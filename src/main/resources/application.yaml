@@ -14,10 +14,6 @@ spring:
 server:
   port: 8080
 
-
-
-
-
 app:
   rate-limit:
     enabled: true
@@ -25,4 +21,4 @@ app:
     refill-tokens: 2
     refill-seconds: 60
     expire-minutes: 1
-    max-entries: 50000
+    max-entries: 500001
