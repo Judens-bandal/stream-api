@@ -35,4 +35,16 @@ public class InfoController {
     public ApiResponse<InfoRes.InfoName> getInfo(@Param("id") int id) {
         return infoService.getInfo(id);
     }
+
+    @GetMapping("/paged")
+    public InfoRes.PagedRes<InfoRes.InfoMainRes> list(
+            @RequestParam(defaultValue = "0") int page,
+            @RequestParam(defaultValue = "10") int size) {
+        return infoService.getPageInfos(page, size);
+    }
+
+    @GetMapping("/bots")
+    public ApiResponse<List<InfoRes.InfoMainRes>> getBots() {
+        return infoService.getAllBot();
+    }
 }

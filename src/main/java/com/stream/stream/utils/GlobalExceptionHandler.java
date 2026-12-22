@@ -2,6 +2,7 @@ package com.stream.stream.exception;
 
 import com.stream.stream.response.ErrorResponse;
 import com.stream.stream.utils.exception.ResourceNotFoundException;
+import com.stream.stream.utils.exception.SecOpsViolationException;
 import jakarta.servlet.http.HttpServletRequest;
 import lombok.extern.slf4j.Slf4j;
 import org.apache.coyote.BadRequestException;
@@ -28,6 +29,14 @@ public class GlobalExceptionHandler {
             HttpServletRequest request
     ) {
         return build(HttpStatus.NOT_FOUND, ex.getMessage(), request.getRequestURI(), null);
+    }
+
+    @ExceptionHandler(SecOpsViolationException.class)
+    public ResponseEntity<ErrorResponse> handleSecOpsViolation(
+            SecOpsViolationException ex,
+            HttpServletRequest request
+    ) {
+        return build(HttpStatus.FORBIDDEN, ex.getMessage(), request.getRequestURI(), null);
     }
 
     @ExceptionHandler(BadRequestException.class)

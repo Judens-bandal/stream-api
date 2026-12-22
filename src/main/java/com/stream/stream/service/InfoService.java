@@ -1,31 +1,31 @@
 package com.stream.stream.service;
 
+import com.stream.stream.common.config.SecOps;
 import com.stream.stream.dtos.InfoRes;
 import com.stream.stream.dtos.InfoDto;
 import com.stream.stream.entity.InfoEntity;
 import com.stream.stream.repo.InfoMyBatis;
 import com.stream.stream.repo.InfoRepository;
 import com.stream.stream.response.ApiResponse;
-import com.stream.stream.utils.exception.BadRequestException;
 import com.stream.stream.utils.exception.ResourceNotFoundException;
 import lombok.RequiredArgsConstructor;
-import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
-import org.springframework.web.server.ResponseStatusException;
 
 import java.util.List;
 
 @Service
 @RequiredArgsConstructor
+@SecOps(SecOps.Operation.READ)
 public class InfoService {
 
     private final InfoRepository infoRepository;
     private final InfoMyBatis infoMyBatis;
 
+    @SecOps(SecOps.Operation.WRITE)
     public ApiResponse<InfoRes.InfoMainRes>createInfo(InfoDto.InfoReq infoReq) {
         try {
             InfoEntity create = InfoEntity.builder()
-                    .name(infoReq.getName())
+                    .name(infoReq.getName()  + ".BOT")
                     .department(infoReq.getDepartment())
                     .build();
 
@@ -46,6 +46,7 @@ public class InfoService {
 
     }
 
+    @SecOps(SecOps.Operation.READ)
     public ApiResponse<InfoRes.InfoName> getInfo(int id) {
        try {
            InfoEntity infoEntity = infoMyBatis.findById(id)
@@ -68,6 +69,7 @@ public class InfoService {
        }
     }
 
+    @SecOps(SecOps.Operation.READ)
     public ApiResponse<List<InfoRes.InfoMainRes>> getInfos() {
         try {
             List<InfoEntity> infoEntities = infoRepository.findAll();
@@ -90,6 +92,53 @@ public class InfoService {
                     .build();
         } catch (Exception e) {
             throw new RuntimeException("Failed to fetch infos", e);
+        }
+    }
+
+
+    @SecOps(SecOps.Operation.READ)
+    public InfoRes.PagedRes<InfoRes.InfoMainRes> getPageInfos(int page, int size){
+        int safePage = Math.max(page, 1);
+        int safeSize = Math.min(Math.max(size, 1), 100);
+        int offset = (safePage - 1) * safeSize;
+
+        try {
+            long total = infoMyBatis.countInfos();
+            List<InfoEntity> infoEntities = infoMyBatis.findPage(safeSize,offset);
+            List<InfoRes.InfoMainRes> infoResList = infoEntities.stream()
+                    .map(infoEntity -> {
+                        InfoRes.InfoMainRes infoRes = new InfoRes.InfoMainRes();
+                        infoRes.setId(infoEntity.getId());
+                        infoRes.setName(infoEntity.getName());
+                        infoRes.setDepartment(infoEntity.getDepartment());
+                        return infoRes;
+                    })
+                    .toList();
+            return InfoRes.PagedRes.of(infoResList, safePage, safeSize, total);
+        } catch (Exception e) {
+            throw new RuntimeException("Failed to fetch paged infos", e);
+        }
+    }
+
+    public ApiResponse<List<InfoRes.InfoMainRes>> getAllBot(){
+        try {
+            List<InfoEntity> bots = infoMyBatis.findAllBot();
+            List<InfoRes.InfoMainRes> botResList = bots.stream()
+                    .map(bot -> {
+                        InfoRes.InfoMainRes botRes = new InfoRes.InfoMainRes();
+                        botRes.setId(bot.getId());
+                        botRes.setName(bot.getName());
+                        botRes.setDepartment(bot.getDepartment());
+                        return botRes;
+                    })
+                    .toList();
+            return ApiResponse.<List<InfoRes.InfoMainRes>>builder()
+                    .code(0)
+                    .data(botResList)
+                    .build();
+
+        } catch (Exception e) {
+            throw new RuntimeException("Failed to fetch all bots", e);
         }
     }
 }
