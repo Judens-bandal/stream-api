@@ -120,6 +120,7 @@ public class InfoService {
         }
     }
 
+    @SecOps(SecOps.Operation.READ)
     public ApiResponse<List<InfoRes.InfoMainRes>> getAllBot(){
         try {
             List<InfoEntity> bots = infoMyBatis.findAllBot();

@@ -16,12 +16,18 @@ import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 import java.time.Instant;
+import java.time.ZoneId;
+import java.time.format.DateTimeFormatter;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
 @Slf4j
 @RestControllerAdvice
 public class GlobalExceptionHandler {
+
+    public static final DateTimeFormatter ERROR_TIMESTAMP_FORMAT =
+            DateTimeFormatter.ofPattern("yyyy:MM:dd HH:mm:ss")
+                    .withZone(ZoneId.systemDefault()); // or ZoneOffset.UTC / ZoneId.of("Asia/Manila")
 
     @ExceptionHandler(ResourceNotFoundException.class)
     public ResponseEntity<ErrorResponse> handleNotFound(
@@ -95,8 +101,7 @@ public class GlobalExceptionHandler {
                 .error(status.getReasonPhrase())
                 .message(message)
                 .path(path)
-                .timestamp(Instant.now())
-                .fieldErrors(fieldErrors)
+                .timestamp(ERROR_TIMESTAMP_FORMAT.format(Instant.now()))
                 .build();
         return ResponseEntity.status(status).body(body);
     }

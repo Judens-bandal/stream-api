@@ -13,6 +13,8 @@ public class ErrorResponse {
     private String error;
     private String message;
     private String path;
-    private Instant timestamp;
+    private String timestamp;
     private Map<String, String> fieldErrors;
 }
+
+
