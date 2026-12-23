@@ -1,6 +1,9 @@
 package com.stream.stream.exception;
 
-import com.stream.stream.response.ErrorResponse;
+import com.stream.stream.utils.ErrorResponse;
+import com.stream.stream.utils.ExceptionCode;
+import com.stream.stream.utils.ValidationErrorCode;
+import com.stream.stream.utils.exception.Excep;
 import com.stream.stream.utils.exception.ResourceNotFoundException;
 import com.stream.stream.utils.exception.SecOpsViolationException;
 import jakarta.servlet.http.HttpServletRequest;
@@ -34,7 +37,7 @@ public class GlobalExceptionHandler {
             ResourceNotFoundException ex,
             HttpServletRequest request
     ) {
-        return build(HttpStatus.NOT_FOUND, ex.getMessage(), request.getRequestURI(), null);
+        return build(HttpStatus.NOT_FOUND, ExceptionCode.NOT_FOUND, ex.getMessage(), request, null);
     }
 
     @ExceptionHandler(SecOpsViolationException.class)
@@ -42,7 +45,7 @@ public class GlobalExceptionHandler {
             SecOpsViolationException ex,
             HttpServletRequest request
     ) {
-        return build(HttpStatus.FORBIDDEN, ex.getMessage(), request.getRequestURI(), null);
+        return build(HttpStatus.FORBIDDEN, ExceptionCode.FORBIDDEN, ex.getMessage(), request, null);
     }
 
     @ExceptionHandler(BadRequestException.class)
@@ -50,7 +53,7 @@ public class GlobalExceptionHandler {
             BadRequestException ex,
             HttpServletRequest request
     ) {
-        return build(HttpStatus.BAD_REQUEST, ex.getMessage(), request.getRequestURI(), null);
+        return build(HttpStatus.BAD_REQUEST, ExceptionCode.BAD_REQUEST, ex.getMessage(), request, null);
     }
 
     @ExceptionHandler(MethodArgumentNotValidException.class)
@@ -62,7 +65,9 @@ public class GlobalExceptionHandler {
         for (FieldError err : ex.getBindingResult().getFieldErrors()) {
             fieldErrors.putIfAbsent(err.getField(), err.getDefaultMessage());
         }
-        return build(HttpStatus.BAD_REQUEST, "Validation failed", request.getRequestURI(), fieldErrors);
+        ValidationErrorCode annotation = ex.getParameter().getMethodAnnotation(ValidationErrorCode.class);
+        ExceptionCode code = annotation == null ? ExceptionCode.BAD_REQUEST : annotation.value();
+        return build(HttpStatus.BAD_REQUEST, code, "Validation failed", request, fieldErrors);
     }
 
     @ExceptionHandler(HttpMessageNotReadableException.class)
@@ -70,7 +75,7 @@ public class GlobalExceptionHandler {
             HttpMessageNotReadableException ex,
             HttpServletRequest request
     ) {
-        return build(HttpStatus.BAD_REQUEST, "Malformed JSON request body", request.getRequestURI(), null);
+        return build(HttpStatus.BAD_REQUEST, ExceptionCode.BAD_REQUEST, "Malformed JSON request body", request, null);
     }
 
     @ExceptionHandler(DataIntegrityViolationException.class)
@@ -78,7 +83,28 @@ public class GlobalExceptionHandler {
             DataIntegrityViolationException ex,
             HttpServletRequest request
     ) {
-        return build(HttpStatus.CONFLICT, "Database constraint violation", request.getRequestURI(), null);
+        return build(HttpStatus.CONFLICT, ExceptionCode.CONFLICT, "Database constraint violation", request, null);
+    }
+
+    @ExceptionHandler(Excep.class)
+    public ResponseEntity<ErrorResponse> handleCustomException(
+            Excep ex,
+            HttpServletRequest request
+    ) {
+        ExceptionCode code = ex.getCustcode();
+        HttpStatus status = switch (code) {
+            case BAD_REQUEST -> HttpStatus.BAD_REQUEST;
+            case UNAUTHORIZED -> HttpStatus.UNAUTHORIZED;
+            case FORBIDDEN -> HttpStatus.FORBIDDEN;
+            case NOT_FOUND -> HttpStatus.NOT_FOUND;
+            case CONFLICT -> HttpStatus.CONFLICT;
+            case TOO_MANY_REQUESTS -> HttpStatus.TOO_MANY_REQUESTS;
+            default -> HttpStatus.INTERNAL_SERVER_ERROR;
+        };
+        if (status.is5xxServerError()) {
+            log.error("Custom error {} on {}", code, request.getRequestURI(), ex);
+        }
+        return build(status, code, ex.getMessage(), request, null);
     }
 
     @ExceptionHandler(Exception.class)
@@ -87,21 +113,26 @@ public class GlobalExceptionHandler {
             HttpServletRequest request
     ) {
         log.error("Unhandled error on {}", request.getRequestURI(), ex);
-        return build(HttpStatus.INTERNAL_SERVER_ERROR, "Internal server error", request.getRequestURI(), null);
+        return build(HttpStatus.INTERNAL_SERVER_ERROR, ExceptionCode.INTERNAL_SERVER_ERROR,
+                "Internal server error", request, null);
     }
 
     private ResponseEntity<ErrorResponse> build(
             HttpStatus status,
+            ExceptionCode custcode,
             String message,
-            String path,
+            HttpServletRequest request,
             Map<String, String> fieldErrors
     ) {
         ErrorResponse body = ErrorResponse.builder()
+                .method(request.getMethod())
+                .uri(request.getRequestURI())
                 .status(status.value())
+                .custcode(custcode)
                 .error(status.getReasonPhrase())
                 .message(message)
-                .path(path)
                 .timestamp(ERROR_TIMESTAMP_FORMAT.format(Instant.now()))
+                .fieldErrors(fieldErrors)
                 .build();
         return ResponseEntity.status(status).body(body);
     }

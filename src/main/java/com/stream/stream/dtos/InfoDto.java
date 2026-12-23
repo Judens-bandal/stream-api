@@ -12,7 +12,7 @@ import lombok.*;
 public class InfoDto {
     @Data
     public static class InfoReq{
-        @NotBlank
+        @NotBlank(message = "Name cannot be blank")
         private String name;
         @NotBlank
         private String department;

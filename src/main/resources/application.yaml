@@ -12,13 +12,34 @@ spring:
     show-sql: true
 
 server:
-  port: 8080
+  port: 8081
 
 app:
   rate-limit:
     enabled: true
+    paths:
+      - /info/create
+#      - /info
     capacity: 2
     refill-tokens: 2
     refill-seconds: 60
     expire-minutes: 1
     max-entries: 500001
+
+  cache:
+    default-ttl: 60s
+    default-max-size: 1000
+    record-stats: true
+    # Tiers and named specs below are not yet used by infoCache.
+    tiers:
+      short:  { ttl: 15s, max-size: 500 }
+      medium: { ttl: 5m,  max-size: 2000 }
+      long:   { ttl: 1h,  max-size: 5000 }
+    # Only put caches here that deviate from default
+    specs:
+      orderById:
+        ttl: 10s
+        max-size: 5000
+      countryList:
+        ttl: 24h
+        max-size: 200

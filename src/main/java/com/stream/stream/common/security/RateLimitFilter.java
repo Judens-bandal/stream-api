@@ -4,7 +4,8 @@ import com.github.benmanes.caffeine.cache.Cache;
 import com.github.benmanes.caffeine.cache.Caffeine;
 import com.stream.stream.common.config.RateLimitProperties;
 import com.stream.stream.exception.GlobalExceptionHandler;
-import com.stream.stream.response.ErrorResponse;
+import com.stream.stream.utils.ErrorResponse;
+import com.stream.stream.utils.ExceptionCode;
 import io.github.bucket4j.Bandwidth;
 import io.github.bucket4j.Bucket;
 import io.github.bucket4j.ConsumptionProbe;
@@ -14,7 +15,6 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.http.HttpStatus;
-import org.springframework.http.MediaType;
 import org.springframework.stereotype.Component;
 import org.springframework.web.filter.OncePerRequestFilter;
 import tools.jackson.databind.json.JsonMapper;
@@ -48,8 +48,9 @@ public class RateLimitFilter extends OncePerRequestFilter {
         if (!properties.isEnabled()) {
             return true;
         }
-        String path = request.getRequestURI();
-        return path.startsWith("/actuator/health");
+        String contextPath = request.getContextPath();
+        String uri = request.getRequestURI();
+        return properties.getPaths().stream().noneMatch(path -> uri.equals(contextPath + path));
     }
 
     @Override
@@ -75,10 +76,12 @@ public class RateLimitFilter extends OncePerRequestFilter {
         response.setContentType(APPLICATION_JSON_VALUE);
 
         ErrorResponse body = ErrorResponse.builder()
+                .method(request.getMethod())
+                .uri(request.getRequestURI())
                 .status(HttpStatus.TOO_MANY_REQUESTS.value())
+                .custcode(ExceptionCode.TOO_MANY_REQUESTS)
                 .error(HttpStatus.TOO_MANY_REQUESTS.getReasonPhrase())
                 .message("Too many requests. Retry in " + retryAfterSeconds + " seconds.")
-                .path(request.getRequestURI())
                 .timestamp(GlobalExceptionHandler.ERROR_TIMESTAMP_FORMAT.format(Instant.now()))
                 .build();
 

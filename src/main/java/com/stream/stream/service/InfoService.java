@@ -7,8 +7,13 @@ import com.stream.stream.entity.InfoEntity;
 import com.stream.stream.repo.InfoMyBatis;
 import com.stream.stream.repo.InfoRepository;
 import com.stream.stream.response.ApiResponse;
+import com.stream.stream.utils.ExceptionCode;
+import com.stream.stream.utils.exception.Excep;
 import com.stream.stream.utils.exception.ResourceNotFoundException;
 import lombok.RequiredArgsConstructor;
+import org.springframework.cache.annotation.CacheConfig;
+import org.springframework.cache.annotation.CacheEvict;
+import org.springframework.cache.annotation.Cacheable;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -16,16 +21,18 @@ import java.util.List;
 @Service
 @RequiredArgsConstructor
 @SecOps(SecOps.Operation.READ)
+@CacheConfig(cacheNames = "infoCache")
 public class InfoService {
 
     private final InfoRepository infoRepository;
     private final InfoMyBatis infoMyBatis;
 
     @SecOps(SecOps.Operation.WRITE)
+    @CacheEvict(key = "'getInfos'")
     public ApiResponse<InfoRes.InfoMainRes>createInfo(InfoDto.InfoReq infoReq) {
         try {
             InfoEntity create = InfoEntity.builder()
-                    .name(infoReq.getName()  + ".BOT")
+                    .name(infoReq.getName())
                     .department(infoReq.getDepartment())
                     .build();
 
@@ -40,37 +47,35 @@ public class InfoService {
                     .data(data)
                     .build();
 
-        } catch (RuntimeException e) {
-            throw new RuntimeException("Failed to create info: " + e.getMessage(), e);
+        } catch (Exception e) {
+            throw new Excep(ExceptionCode.CREATE_INFO_ERR, e);
         }
 
     }
 
     @SecOps(SecOps.Operation.READ)
-    public ApiResponse<InfoRes.InfoName> getInfo(int id) {
+    public InfoRes.InfoName getInfo(int id) {
        try {
            InfoEntity infoEntity = infoMyBatis.findById(id)
-                   .orElseThrow(() -> new ResourceNotFoundException(
-                           "Info not found with id: " + id));
+                   .orElseThrow(() -> new Excep(ExceptionCode.INFO_NOT_FOUND));
 
            InfoRes.InfoName infoName = new InfoRes.InfoName();
            infoName.setId(infoEntity.getId());
            infoName.setName(infoEntity.getName());
 
 
-           return ApiResponse.<InfoRes.InfoName>builder()
-                   .code(0)
-                   .data(infoName)
-                   .build();
-       } catch (ResourceNotFoundException e) {
-           throw e;
+           return infoName;
+
+       } catch (Excep excep){
+              throw excep;
        } catch (Exception e) {
-           throw new RuntimeException("Failed to fetch info for id: " + id, e);
+           throw new Excep(ExceptionCode.INFO_FETCH_ERR, e);
        }
     }
 
     @SecOps(SecOps.Operation.READ)
-    public ApiResponse<List<InfoRes.InfoMainRes>> getInfos() {
+    @Cacheable(key = "'getInfos'", unless = "#result == null || #result.isEmpty()")
+    public List<InfoRes.InfoMainRes> getInfos() {
         try {
             List<InfoEntity> infoEntities = infoRepository.findAll();
             List<InfoRes.InfoMainRes> infoResList = infoEntities.stream()
@@ -86,12 +91,9 @@ public class InfoService {
 
             System.out.println("Fetched infos: " + infoResList); // Debugging log
 
-            return ApiResponse.<List<InfoRes.InfoMainRes>>builder()
-                    .code(0)
-                    .data(infoResList)
-                    .build();
+            return  infoResList;
         } catch (Exception e) {
-            throw new RuntimeException("Failed to fetch infos", e);
+            throw new Excep(ExceptionCode.INFO_FETCH_ERR, e);
         }
     }
 
@@ -116,7 +118,7 @@ public class InfoService {
                     .toList();
             return InfoRes.PagedRes.of(infoResList, safePage, safeSize, total);
         } catch (Exception e) {
-            throw new RuntimeException("Failed to fetch paged infos", e);
+            throw new Excep(ExceptionCode.INFO_FETCH_ERR, e);
         }
     }
 
@@ -139,7 +141,7 @@ public class InfoService {
                     .build();
 
         } catch (Exception e) {
-            throw new RuntimeException("Failed to fetch all bots", e);
+            throw new Excep(ExceptionCode.INFO_FETCH_ERR, e);
         }
     }
 }
