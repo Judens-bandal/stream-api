@@ -63,7 +63,10 @@ public class RateLimitFilter extends OncePerRequestFilter {
             HttpServletResponse response,
             FilterChain filterChain
     ) throws ServletException, IOException {
-        String key = resolveClientKey(request);
+        String path = request.getRequestURI().substring(request.getContextPath().length());
+        String key = path.startsWith("/auth/")
+                ? "auth-ip:" + request.getRemoteAddr()
+                : resolveClientKey(request);
         Bucket bucket = buckets.get(key, k -> createBucket());
 
         ConsumptionProbe probe = bucket.tryConsumeAndReturnRemaining(1);

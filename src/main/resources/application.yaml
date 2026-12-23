@@ -15,11 +15,15 @@ server:
   port: 8081
 
 app:
+  security:
+    jwt-secret: ${JWT_SECRET}
   rate-limit:
     enabled: true
     paths:
       - /info/create
       - /info
+      - /auth/login
+      - /auth/register
     capacity: 2
     refill-tokens: 2
     refill-seconds: 60
