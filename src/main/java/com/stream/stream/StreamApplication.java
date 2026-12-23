@@ -21,13 +21,10 @@ import java.util.stream.Collectors;
 public class StreamApplication {
 	@PostConstruct
 	public void started() {
-		// Set the default timezone to PST
 		TimeZone.setDefault(TimeZone.getTimeZone("PST"));
 	}
 
 	public static void main(String[] args) {
-
-
 		SpringApplication.run(StreamApplication.class, args);
 	}
 
