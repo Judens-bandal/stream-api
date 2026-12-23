@@ -4,8 +4,10 @@ import com.github.benmanes.caffeine.cache.Cache;
 import com.github.benmanes.caffeine.cache.Caffeine;
 import com.stream.stream.common.config.RateLimitProperties;
 import com.stream.stream.exception.GlobalExceptionHandler;
+import com.stream.stream.service.ErrorLogService;
 import com.stream.stream.utils.ErrorResponse;
 import com.stream.stream.utils.ExceptionCode;
+import com.stream.stream.utils.RequestDevice;
 import io.github.bucket4j.Bandwidth;
 import io.github.bucket4j.Bucket;
 import io.github.bucket4j.ConsumptionProbe;
@@ -32,11 +34,13 @@ public class RateLimitFilter extends OncePerRequestFilter {
 
     private final RateLimitProperties properties;
     private final JsonMapper jsonMapper;
+    private final ErrorLogService errorLogService;
     private final Cache<String, Bucket> buckets;
 
-    public RateLimitFilter(RateLimitProperties properties, JsonMapper jsonMapper) {
+    public RateLimitFilter(RateLimitProperties properties, JsonMapper jsonMapper, ErrorLogService errorLogService) {
         this.properties = properties;
         this.jsonMapper = jsonMapper;
+        this.errorLogService = errorLogService;
         this.buckets = Caffeine.newBuilder()
                 .expireAfterAccess(properties.getExpireMinutes(), TimeUnit.MINUTES)
                 .maximumSize(properties.getMaxEntries())
@@ -75,16 +79,23 @@ public class RateLimitFilter extends OncePerRequestFilter {
         response.setHeader("Retry-After", String.valueOf(retryAfterSeconds));
         response.setContentType(APPLICATION_JSON_VALUE);
 
+        String userAgent = request.getHeader("User-Agent");
+        RequestDevice device = RequestDevice.fromUserAgent(userAgent);
         ErrorResponse body = ErrorResponse.builder()
                 .method(request.getMethod())
                 .uri(request.getRequestURI())
                 .status(HttpStatus.TOO_MANY_REQUESTS.value())
-                .custcode(ExceptionCode.TOO_MANY_REQUESTS)
+                .custom_code(ExceptionCode.TOO_MANY_REQUESTS)
                 .error(HttpStatus.TOO_MANY_REQUESTS.getReasonPhrase())
                 .message("Too many requests. Retry in " + retryAfterSeconds + " seconds.")
                 .timestamp(GlobalExceptionHandler.ERROR_TIMESTAMP_FORMAT.format(Instant.now()))
+                .field_errors(null)
+                .ip(request.getHeader("X-Forwarded-For") != null ? request.getHeader("X-Forwarded-For") : request.getRemoteAddr())
+                .user_agent(userAgent)
+                .device(device.device())
+                .os(device.os())
                 .build();
-
+        errorLogService.record(body);
         jsonMapper.writeValue(response.getOutputStream(), body);
     }
 

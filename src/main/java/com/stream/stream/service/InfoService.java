@@ -21,14 +21,14 @@ import java.util.List;
 @Service
 @RequiredArgsConstructor
 @SecOps(SecOps.Operation.READ)
-@CacheConfig(cacheNames = "infoCache")
+//@CacheConfig(cacheNames = "infoCache")
 public class InfoService {
 
     private final InfoRepository infoRepository;
     private final InfoMyBatis infoMyBatis;
 
     @SecOps(SecOps.Operation.WRITE)
-    @CacheEvict(key = "'getInfos'")
+//    @CacheEvict(key = "'getInfos'")
     public ApiResponse<InfoRes.InfoMainRes>createInfo(InfoDto.InfoReq infoReq) {
         try {
             InfoEntity create = InfoEntity.builder()
@@ -74,7 +74,7 @@ public class InfoService {
     }
 
     @SecOps(SecOps.Operation.READ)
-    @Cacheable(key = "'getInfos'", unless = "#result == null || #result.isEmpty()")
+//    @Cacheable(key = "'getInfos'", unless = "#result == null || #result.isEmpty()")
     public List<InfoRes.InfoMainRes> getInfos() {
         try {
             List<InfoEntity> infoEntities = infoRepository.findAll();

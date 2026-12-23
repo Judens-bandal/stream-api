@@ -19,7 +19,7 @@ app:
     enabled: true
     paths:
       - /info/create
-#      - /info
+      - /info
     capacity: 2
     refill-tokens: 2
     refill-seconds: 60

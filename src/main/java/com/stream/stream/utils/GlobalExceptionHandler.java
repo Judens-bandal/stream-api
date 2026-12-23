@@ -1,7 +1,9 @@
 package com.stream.stream.exception;
 
+import com.stream.stream.service.ErrorLogService;
 import com.stream.stream.utils.ErrorResponse;
 import com.stream.stream.utils.ExceptionCode;
+import com.stream.stream.utils.RequestDevice;
 import com.stream.stream.utils.ValidationErrorCode;
 import com.stream.stream.utils.exception.Excep;
 import com.stream.stream.utils.exception.ResourceNotFoundException;
@@ -9,6 +11,7 @@ import com.stream.stream.utils.exception.SecOpsViolationException;
 import jakarta.servlet.http.HttpServletRequest;
 import lombok.extern.slf4j.Slf4j;
 import org.apache.coyote.BadRequestException;
+import lombok.RequiredArgsConstructor;
 import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -26,7 +29,10 @@ import java.util.Map;
 
 @Slf4j
 @RestControllerAdvice
+@RequiredArgsConstructor
 public class GlobalExceptionHandler {
+
+    private final ErrorLogService errorLogService;
 
     public static final DateTimeFormatter ERROR_TIMESTAMP_FORMAT =
             DateTimeFormatter.ofPattern("yyyy:MM:dd HH:mm:ss")
@@ -119,21 +125,29 @@ public class GlobalExceptionHandler {
 
     private ResponseEntity<ErrorResponse> build(
             HttpStatus status,
-            ExceptionCode custcode,
+            ExceptionCode custom_code,
             String message,
             HttpServletRequest request,
             Map<String, String> fieldErrors
     ) {
+        String userAgent = request.getHeader("User-Agent");
+        RequestDevice device = RequestDevice.fromUserAgent(userAgent);
         ErrorResponse body = ErrorResponse.builder()
                 .method(request.getMethod())
                 .uri(request.getRequestURI())
                 .status(status.value())
-                .custcode(custcode)
+                .custom_code(custom_code)
                 .error(status.getReasonPhrase())
                 .message(message)
                 .timestamp(ERROR_TIMESTAMP_FORMAT.format(Instant.now()))
-                .fieldErrors(fieldErrors)
+                .field_errors(fieldErrors)
+                .ip(request.getHeader("X-Forwarded-For") != null ? request.getHeader("X-Forwarded-For") : request.getRemoteAddr())
+                .user_agent(userAgent)
+                .device(device.device())
+                .os(device.os())
                 .build();
+
+        errorLogService.record(body);
         return ResponseEntity.status(status).body(body);
     }
 }
