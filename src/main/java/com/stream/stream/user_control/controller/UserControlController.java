@@ -26,4 +26,11 @@ public class UserControlController {
 
         return  new ResponseEntity<>(new MultiResponse<>(users), HttpStatus.OK);
     }
+
+    @GetMapping("/errors")
+    public ResponseEntity getAllUsersForTesting(HttpServletRequest request){
+        List<ReqResUSerControl.ErrorRes> errors  = userControl.getAllErrors(request);
+
+        return  new ResponseEntity<>(new MultiResponse<>(errors), HttpStatus.OK);
+    }
 }
