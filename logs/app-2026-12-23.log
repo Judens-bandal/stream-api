@@ -6857,3 +6857,435 @@
   "message" : "Started StreamApplication in 2.998 seconds (process running for 3.194)",
   "context" : "default"
 }
+{
+  "timestamp" : "2026-12-23T10:00:51.078Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.AuthIntegrationTest",
+  "message" : "Starting AuthIntegrationTest using Java 17.0.21.1 with PID 89500 (started by den in /home/den/Desktop/Den/stream)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:51.088Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.AuthIntegrationTest",
+  "message" : "No active profile set, falling back to 1 default profile: \"default\"",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:51.187Z",
+  "level" : "INFO",
+  "thread" : "background-preinit",
+  "logger" : "org.hibernate.validator.internal.util.Version",
+  "message" : "HV000001: Hibernate Validator 9.0.3.Final",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:51.516Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.repository.config.RepositoryConfigurationDelegate",
+  "message" : "Bootstrapping Spring Data JPA repositories in DEFAULT mode.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:51.544Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.repository.config.RepositoryConfigurationDelegate",
+  "message" : "Finished Spring Data repository scanning in 23 ms. Found 3 JPA repository interfaces.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:52.187Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.jpa",
+  "message" : "HHH008540: Processing PersistenceUnitInfo [name: default]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:52.229Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000001: Hibernate ORM core version 7.2.26.Final",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:52.612Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo",
+  "message" : "No LoadTimeWeaver setup: ignoring JPA class transformer",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:52.648Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Starting...",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:52.862Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.pool.HikariPool",
+  "message" : "HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@77aeba9b",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:52.863Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Start completed.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:52.915Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.connections.pooling",
+  "message" : "HHH10001005: Database info:\n\tDatabase JDBC URL [jdbc:mysql://localhost:3306/info_db]\n\tDatabase driver: MySQL Connector/J\n\tDatabase dialect: MySQLDialect\n\tDatabase version: 8.0.46\n\tDefault catalog/schema: info_db/undefined\n\tAutocommit mode: undefined/unknown\n\tIsolation level: REPEATABLE_READ [default REPEATABLE_READ]\n\tJDBC fetch size: none\n\tPool: DataSourceConnectionProvider\n\tMinimum pool size: undefined/unknown\n\tMaximum pool size: undefined/unknown",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:53.378Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000182: No default (no-argument) constructor for class [com.stream.stream.entity.ErrorLogEntity] (class must be instantiated by Interceptor)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:53.481Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:53.521Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean",
+  "message" : "Initialized JPA EntityManagerFactory for persistence unit 'default'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:54.016Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.jpa.repository.query.QueryEnhancerFactories",
+  "message" : "Hibernate is in classpath; If applicable, HQL parser will be used.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:54.671Z",
+  "level" : "WARN",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration",
+  "message" : "spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:55.548Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.AuthIntegrationTest",
+  "message" : "Started AuthIntegrationTest in 4.777 seconds (process running for 5.399)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:55.837Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.test.mock.web.SpringBootMockServletContext",
+  "message" : "Initializing Spring TestDispatcherServlet ''",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:55.838Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.test.web.servlet.TestDispatcherServlet",
+  "message" : "Initializing Servlet ''",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:55.839Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.test.web.servlet.TestDispatcherServlet",
+  "message" : "Completed initialization in 1 ms",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:56.511Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.test.mock.web.SpringBootMockServletContext",
+  "message" : "Initializing Spring TestDispatcherServlet ''",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:56.511Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.test.web.servlet.TestDispatcherServlet",
+  "message" : "Initializing Servlet ''",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:56.512Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.test.web.servlet.TestDispatcherServlet",
+  "message" : "Completed initialization in 0 ms",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:57.508Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.test.context.support.AnnotationConfigContextLoaderUtils",
+  "message" : "Could not detect default configuration classes for test class [com.stream.stream.StreamApplicationTests]: StreamApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:57.510Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.test.context.SpringBootTestContextBootstrapper",
+  "message" : "Found @SpringBootConfiguration com.stream.stream.StreamApplication for test class com.stream.stream.StreamApplicationTests",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:57.511Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.test.context.support.AnnotationConfigContextLoaderUtils",
+  "message" : "Could not detect default configuration classes for test class [com.stream.stream.StreamApplicationTests]: StreamApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:57.512Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.test.context.SpringBootTestContextBootstrapper",
+  "message" : "Found @SpringBootConfiguration com.stream.stream.StreamApplication for test class com.stream.stream.StreamApplicationTests",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:57.532Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplicationTests",
+  "message" : "Starting StreamApplicationTests using Java 17.0.21.1 with PID 89500 (started by den in /home/den/Desktop/Den/stream)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:57.533Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplicationTests",
+  "message" : "No active profile set, falling back to 1 default profile: \"default\"",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:57.696Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.repository.config.RepositoryConfigurationDelegate",
+  "message" : "Bootstrapping Spring Data JPA repositories in DEFAULT mode.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:57.726Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.repository.config.RepositoryConfigurationDelegate",
+  "message" : "Finished Spring Data repository scanning in 23 ms. Found 3 JPA repository interfaces.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:57.910Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.jpa",
+  "message" : "HHH008540: Processing PersistenceUnitInfo [name: default]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:57.938Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo",
+  "message" : "No LoadTimeWeaver setup: ignoring JPA class transformer",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:57.941Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-2 - Starting...",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:57.964Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.pool.HikariPool",
+  "message" : "HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@577457ad",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:57.965Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-2 - Start completed.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:57.967Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.connections.pooling",
+  "message" : "HHH10001005: Database info:\n\tDatabase JDBC URL [jdbc:mysql://localhost:3306/info_db]\n\tDatabase driver: MySQL Connector/J\n\tDatabase dialect: MySQLDialect\n\tDatabase version: 8.0.46\n\tDefault catalog/schema: info_db/undefined\n\tAutocommit mode: undefined/unknown\n\tIsolation level: REPEATABLE_READ [default REPEATABLE_READ]\n\tJDBC fetch size: none\n\tPool: DataSourceConnectionProvider\n\tMinimum pool size: undefined/unknown\n\tMaximum pool size: undefined/unknown",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:58.041Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000182: No default (no-argument) constructor for class [com.stream.stream.entity.ErrorLogEntity] (class must be instantiated by Interceptor)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:58.050Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:58.068Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean",
+  "message" : "Initialized JPA EntityManagerFactory for persistence unit 'default'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:58.450Z",
+  "level" : "WARN",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration",
+  "message" : "spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:58.606Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplicationTests",
+  "message" : "Started StreamApplicationTests in 1.09 seconds (process running for 8.457)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:58.631Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean",
+  "message" : "Closing JPA EntityManagerFactory for persistence unit 'default'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:58.632Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Shutdown initiated...",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:58.636Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Shutdown completed.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:58.638Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean",
+  "message" : "Closing JPA EntityManagerFactory for persistence unit 'default'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:58.639Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-2 - Shutdown initiated...",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:00:58.641Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-2 - Shutdown completed.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:01:45.779Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "org.springframework.boot.tomcat.GracefulShutdown",
+  "message" : "Commencing graceful shutdown. Waiting for active requests to complete",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:01:45.781Z",
+  "level" : "INFO",
+  "thread" : "tomcat-shutdown",
+  "logger" : "org.springframework.boot.tomcat.GracefulShutdown",
+  "message" : "Graceful shutdown complete",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:01:45.784Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean",
+  "message" : "Closing JPA EntityManagerFactory for persistence unit 'default'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:01:45.785Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Shutdown initiated...",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-23T10:01:45.789Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Shutdown completed.",
+  "context" : "default"
+}

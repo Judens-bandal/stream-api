@@ -1,6 +1,6 @@
 package com.stream.stream;
 
-import com.stream.stream.enums.Department;
+import com.stream.stream.info.model.Department;
 import jakarta.annotation.PostConstruct;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
