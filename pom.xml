@@ -156,6 +156,25 @@
 	<build>
 		<plugins>
 			<plugin>
+				<groupId>org.codehaus.mojo</groupId>
+				<artifactId>exec-maven-plugin</artifactId>
+				<version>3.5.0</version>
+				<executions>
+					<execution>
+						<id>bump</id>
+						<configuration>
+							<executable>java</executable>
+							<arguments>
+								<argument>--class-path</argument>
+								<classpath/>
+								<argument>${project.basedir}/src/main/java/com/stream/stream/tools/VersionBump.java</argument>
+								<argument>${project.basedir}</argument>
+							</arguments>
+						</configuration>
+					</execution>
+				</executions>
+			</plugin>
+			<plugin>
 				<groupId>org.springframework.boot</groupId>
 				<artifactId>spring-boot-maven-plugin</artifactId>
 			</plugin>

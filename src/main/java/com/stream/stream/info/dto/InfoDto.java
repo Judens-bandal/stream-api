@@ -14,7 +14,7 @@ public class InfoDto {
     public static class InfoReq{
         @NotBlank(message = "Name cannot be blank")
         private String name;
-        @NotBlank
+        @NotBlank(message = "Department cannot be blank")
         private String department;
     }
 }

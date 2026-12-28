@@ -1,0 +1,1316 @@
+{
+  "timestamp" : "2026-12-28T01:00:47.164Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplication",
+  "message" : "Starting StreamApplication using Java 21.0.13.1 with PID 12394 (/home/den/Desktop/Den/stream/target/classes started by den in /home/den/Desktop/Den/stream)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:47.173Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplication",
+  "message" : "No active profile set, falling back to 1 default profile: \"default\"",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:47.259Z",
+  "level" : "INFO",
+  "thread" : "background-preinit",
+  "logger" : "org.hibernate.validator.internal.util.Version",
+  "message" : "HV000001: Hibernate Validator 9.0.3.Final",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:47.679Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.repository.config.RepositoryConfigurationDelegate",
+  "message" : "Bootstrapping Spring Data JPA repositories in DEFAULT mode.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:47.736Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.repository.config.RepositoryConfigurationDelegate",
+  "message" : "Finished Spring Data repository scanning in 49 ms. Found 3 JPA repository interfaces.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:48.306Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.tomcat.TomcatWebServer",
+  "message" : "Tomcat initialized with port 8081 (http)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:48.317Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.coyote.http11.Http11NioProtocol",
+  "message" : "Initializing ProtocolHandler [\"http-nio-8081\"]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:48.319Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.catalina.core.StandardService",
+  "message" : "Starting service [Tomcat]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:48.320Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.catalina.core.StandardEngine",
+  "message" : "Starting Servlet engine: [Apache Tomcat/11.0.30]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:48.351Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.web.context.servlet.WebApplicationContextInitializer",
+  "message" : "Root WebApplicationContext: initialization completed in 1152 ms",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:48.670Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.jpa",
+  "message" : "HHH008540: Processing PersistenceUnitInfo [name: default]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:48.706Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000001: Hibernate ORM core version 7.2.26.Final",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:48.974Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo",
+  "message" : "No LoadTimeWeaver setup: ignoring JPA class transformer",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:48.995Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Starting...",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:49.196Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.pool.HikariPool",
+  "message" : "HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7c1c0892",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:49.197Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Start completed.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:49.252Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.connections.pooling",
+  "message" : "HHH10001005: Database info:\n\tDatabase JDBC URL [jdbc:mysql://localhost:3306/info_db]\n\tDatabase driver: MySQL Connector/J\n\tDatabase dialect: MySQLDialect\n\tDatabase version: 8.0.46\n\tDefault catalog/schema: info_db/undefined\n\tAutocommit mode: undefined/unknown\n\tIsolation level: REPEATABLE_READ [default REPEATABLE_READ]\n\tJDBC fetch size: none\n\tPool: DataSourceConnectionProvider\n\tMinimum pool size: undefined/unknown\n\tMaximum pool size: undefined/unknown",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:49.605Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000182: No default (no-argument) constructor for class [com.stream.stream.error.entity.ErrorLogEntity] (class must be instantiated by Interceptor)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:49.727Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:49.766Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean",
+  "message" : "Initialized JPA EntityManagerFactory for persistence unit 'default'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:49.832Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.jpa.repository.query.QueryEnhancerFactories",
+  "message" : "Hibernate is in classpath; If applicable, HQL parser will be used.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:50.318Z",
+  "level" : "WARN",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration",
+  "message" : "spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:50.758Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.coyote.http11.Http11NioProtocol",
+  "message" : "Starting ProtocolHandler [\"http-nio-8081\"]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:50.767Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.tomcat.TomcatWebServer",
+  "message" : "Tomcat started on port 8081 (http) with context path '/'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:00:50.772Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplication",
+  "message" : "Started StreamApplication in 4.02 seconds (process running for 4.244)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:01:07.283Z",
+  "level" : "INFO",
+  "thread" : "http-nio-8081-exec-2",
+  "logger" : "org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]",
+  "message" : "Initializing Spring DispatcherServlet 'dispatcherServlet'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:01:07.283Z",
+  "level" : "INFO",
+  "thread" : "http-nio-8081-exec-2",
+  "logger" : "org.springframework.web.servlet.DispatcherServlet",
+  "message" : "Initializing Servlet 'dispatcherServlet'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:01:07.284Z",
+  "level" : "INFO",
+  "thread" : "http-nio-8081-exec-2",
+  "logger" : "org.springframework.web.servlet.DispatcherServlet",
+  "message" : "Completed initialization in 1 ms",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:02:17.681Z",
+  "level" : "ERROR",
+  "thread" : "http-nio-8081-exec-4",
+  "logger" : "com.stream.stream.error.web.GlobalExceptionHandler",
+  "message" : "Custom error INFO_FETCH_ERR on /info/paged",
+  "context" : "default",
+  "exception" : "com.stream.stream.error.exception.Excep: Failed to fetch info\n\tat com.stream.stream.info.service.InfoService.getPageInfos(InfoService.java:129)\n\tat com.stream.stream.info.controller.InfoController.list(InfoController.java:55)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\n\tat org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:241)\n\tat org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:173)\n\tat org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:106)\n\tat org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:923)\n\tat org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:842)\n\tat org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:75)\n\tat org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:952)\n\tat org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:855)\n\tat org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:989)\n\tat org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:881)\n\tat jakarta.servlet.http.HttpServlet.service(HttpServlet.java:637)\n\tat org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:863)\n\tat jakarta.servlet.http.HttpServlet.service(HttpServlet.java:725)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132)\n\tat org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:90)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:97)\n\tat org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:378)\n\tat org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)\n\tat org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)\n\tat org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:101)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.authentication.AuthenticationFilter.doFilterInternal(AuthenticationFilter.java:194)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter.doFilterInternal(BearerTokenAuthenticationFilter.java:210)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.oauth2.server.resource.web.OAuth2ProtectedResourceMetadataFilter.doFilterInternal(OAuth2ProtectedResourceMetadataFilter.java:97)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)\n\tat org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:80)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:91)\n\tat org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:76)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)\n\tat org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)\n\tat org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)\n\tat org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:102)\n\tat org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:41)\n\tat org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:102)\n\tat org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:63)\n\tat org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)\n\tat org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:344)\n\tat org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:261)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:89)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:82)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:188)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164)\n\tat org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)\n\tat org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540)\n\tat org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:118)\n\tat org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86)\n\tat org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71)\n\tat org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:348)\n\tat org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:426)\n\tat org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71)\n\tat org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1330)\n\tat org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2203)\n\tat org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74)\n\tat org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:995)\n\tat org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481)\n\tat org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)\n\tat java.base/java.lang.Thread.run(Thread.java:1583)\nCaused by: org.springframework.jdbc.BadSqlGrammarException: \n### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '= 10 \n OFFSET = 30' at line 9\n### The error may exist in com/stream/stream/info/repository/InfoMyBatis.java (best guess)\n### The error may involve com.stream.stream.info.repository.InfoMyBatis.findInfosByPage-Inline\n### The error occurred while setting parameters\n### SQL: SELECT   id,  name, department FROM   infos  ORDER BY  id   DESC LIMIT = ?   OFFSET = ?\n### Cause: java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '= 10 \n OFFSET = 30' at line 9\n; bad SQL grammar []\n\tat org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:233)\n\tat org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:91)\n\tat org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:95)\n\tat org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:362)\n\tat jdk.proxy2/jdk.proxy2.$Proxy93.selectList(Unknown Source)\n\tat org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:209)\n\tat org.apache.ibatis.binding.MapperMethod.executeForMany(MapperMethod.java:147)\n\tat org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:80)\n\tat org.apache.ibatis.binding.MapperProxy$PlainMethodInvoker.invoke(MapperProxy.java:141)\n\tat org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:86)\n\tat jdk.proxy2/jdk.proxy2.$Proxy172.findInfosByPage(Unknown Source)\n\tat com.stream.stream.info.service.InfoService.getPageInfos(InfoService.java:117)\n\t... 101 common frames omitted\nCaused by: java.sql.SQLSyntaxErrorException: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '= 10 \n OFFSET = 30' at line 9\n\tat com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:112)\n\tat com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:114)\n\tat com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:988)\n\tat com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:383)\n\tat com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)\n\tat com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)\n\tat org.apache.ibatis.executor.statement.PreparedStatementHandler.query(PreparedStatementHandler.java:65)\n\tat org.apache.ibatis.executor.statement.RoutingStatementHandler.query(RoutingStatementHandler.java:80)\n\tat org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:65)\n\tat org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:336)\n\tat org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:158)\n\tat org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:110)\n\tat org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:90)\n\tat org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:154)\n\tat org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:147)\n\tat org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:142)\n\tat java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:580)\n\tat org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:348)\n\t... 109 common frames omitted\n"
+}
+{
+  "timestamp" : "2026-12-28T01:03:45.484Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "org.springframework.boot.tomcat.GracefulShutdown",
+  "message" : "Commencing graceful shutdown. Waiting for active requests to complete",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:45.485Z",
+  "level" : "INFO",
+  "thread" : "tomcat-shutdown",
+  "logger" : "org.springframework.boot.tomcat.GracefulShutdown",
+  "message" : "Graceful shutdown complete",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:45.488Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean",
+  "message" : "Closing JPA EntityManagerFactory for persistence unit 'default'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:45.489Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Shutdown initiated...",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:45.492Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Shutdown completed.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:47.356Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplication",
+  "message" : "Starting StreamApplication using Java 21.0.13.1 with PID 13083 (/home/den/Desktop/Den/stream/target/classes started by den in /home/den/Desktop/Den/stream)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:47.367Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplication",
+  "message" : "No active profile set, falling back to 1 default profile: \"default\"",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:47.440Z",
+  "level" : "INFO",
+  "thread" : "background-preinit",
+  "logger" : "org.hibernate.validator.internal.util.Version",
+  "message" : "HV000001: Hibernate Validator 9.0.3.Final",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:47.728Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.repository.config.RepositoryConfigurationDelegate",
+  "message" : "Bootstrapping Spring Data JPA repositories in DEFAULT mode.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:47.757Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.repository.config.RepositoryConfigurationDelegate",
+  "message" : "Finished Spring Data repository scanning in 23 ms. Found 3 JPA repository interfaces.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:48.153Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.tomcat.TomcatWebServer",
+  "message" : "Tomcat initialized with port 8081 (http)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:48.160Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.coyote.http11.Http11NioProtocol",
+  "message" : "Initializing ProtocolHandler [\"http-nio-8081\"]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:48.162Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.catalina.core.StandardService",
+  "message" : "Starting service [Tomcat]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:48.162Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.catalina.core.StandardEngine",
+  "message" : "Starting Servlet engine: [Apache Tomcat/11.0.30]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:48.196Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.web.context.servlet.WebApplicationContextInitializer",
+  "message" : "Root WebApplicationContext: initialization completed in 802 ms",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:48.494Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.jpa",
+  "message" : "HHH008540: Processing PersistenceUnitInfo [name: default]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:48.518Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000001: Hibernate ORM core version 7.2.26.Final",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:48.753Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo",
+  "message" : "No LoadTimeWeaver setup: ignoring JPA class transformer",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:48.772Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Starting...",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:48.954Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.pool.HikariPool",
+  "message" : "HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3b3a3a92",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:48.955Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Start completed.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:49.009Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.connections.pooling",
+  "message" : "HHH10001005: Database info:\n\tDatabase JDBC URL [jdbc:mysql://localhost:3306/info_db]\n\tDatabase driver: MySQL Connector/J\n\tDatabase dialect: MySQLDialect\n\tDatabase version: 8.0.46\n\tDefault catalog/schema: info_db/undefined\n\tAutocommit mode: undefined/unknown\n\tIsolation level: REPEATABLE_READ [default REPEATABLE_READ]\n\tJDBC fetch size: none\n\tPool: DataSourceConnectionProvider\n\tMinimum pool size: undefined/unknown\n\tMaximum pool size: undefined/unknown",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:49.364Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000182: No default (no-argument) constructor for class [com.stream.stream.error.entity.ErrorLogEntity] (class must be instantiated by Interceptor)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:49.484Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:49.526Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean",
+  "message" : "Initialized JPA EntityManagerFactory for persistence unit 'default'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:49.596Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.jpa.repository.query.QueryEnhancerFactories",
+  "message" : "Hibernate is in classpath; If applicable, HQL parser will be used.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:50.083Z",
+  "level" : "WARN",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration",
+  "message" : "spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:50.528Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.coyote.http11.Http11NioProtocol",
+  "message" : "Starting ProtocolHandler [\"http-nio-8081\"]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:50.536Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.tomcat.TomcatWebServer",
+  "message" : "Tomcat started on port 8081 (http) with context path '/'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:50.540Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplication",
+  "message" : "Started StreamApplication in 3.557 seconds (process running for 3.759)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:55.613Z",
+  "level" : "INFO",
+  "thread" : "http-nio-8081-exec-1",
+  "logger" : "org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]",
+  "message" : "Initializing Spring DispatcherServlet 'dispatcherServlet'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:55.614Z",
+  "level" : "INFO",
+  "thread" : "http-nio-8081-exec-1",
+  "logger" : "org.springframework.web.servlet.DispatcherServlet",
+  "message" : "Initializing Servlet 'dispatcherServlet'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:03:55.615Z",
+  "level" : "INFO",
+  "thread" : "http-nio-8081-exec-1",
+  "logger" : "org.springframework.web.servlet.DispatcherServlet",
+  "message" : "Completed initialization in 1 ms",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:12.346Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "org.springframework.boot.tomcat.GracefulShutdown",
+  "message" : "Commencing graceful shutdown. Waiting for active requests to complete",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:12.349Z",
+  "level" : "INFO",
+  "thread" : "tomcat-shutdown",
+  "logger" : "org.springframework.boot.tomcat.GracefulShutdown",
+  "message" : "Graceful shutdown complete",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:12.353Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean",
+  "message" : "Closing JPA EntityManagerFactory for persistence unit 'default'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:12.355Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Shutdown initiated...",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:12.359Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Shutdown completed.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:14.222Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplication",
+  "message" : "Starting StreamApplication using Java 21.0.13.1 with PID 13322 (/home/den/Desktop/Den/stream/target/classes started by den in /home/den/Desktop/Den/stream)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:14.233Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplication",
+  "message" : "No active profile set, falling back to 1 default profile: \"default\"",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:14.316Z",
+  "level" : "INFO",
+  "thread" : "background-preinit",
+  "logger" : "org.hibernate.validator.internal.util.Version",
+  "message" : "HV000001: Hibernate Validator 9.0.3.Final",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:14.600Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.repository.config.RepositoryConfigurationDelegate",
+  "message" : "Bootstrapping Spring Data JPA repositories in DEFAULT mode.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:14.627Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.repository.config.RepositoryConfigurationDelegate",
+  "message" : "Finished Spring Data repository scanning in 22 ms. Found 3 JPA repository interfaces.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:15.012Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.tomcat.TomcatWebServer",
+  "message" : "Tomcat initialized with port 8081 (http)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:15.019Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.coyote.http11.Http11NioProtocol",
+  "message" : "Initializing ProtocolHandler [\"http-nio-8081\"]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:15.021Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.catalina.core.StandardService",
+  "message" : "Starting service [Tomcat]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:15.021Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.catalina.core.StandardEngine",
+  "message" : "Starting Servlet engine: [Apache Tomcat/11.0.30]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:15.046Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.web.context.servlet.WebApplicationContextInitializer",
+  "message" : "Root WebApplicationContext: initialization completed in 787 ms",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:15.355Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.jpa",
+  "message" : "HHH008540: Processing PersistenceUnitInfo [name: default]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:15.380Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000001: Hibernate ORM core version 7.2.26.Final",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:15.610Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo",
+  "message" : "No LoadTimeWeaver setup: ignoring JPA class transformer",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:15.629Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Starting...",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:15.805Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.pool.HikariPool",
+  "message" : "HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6eae3730",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:15.807Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Start completed.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:15.868Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.connections.pooling",
+  "message" : "HHH10001005: Database info:\n\tDatabase JDBC URL [jdbc:mysql://localhost:3306/info_db]\n\tDatabase driver: MySQL Connector/J\n\tDatabase dialect: MySQLDialect\n\tDatabase version: 8.0.46\n\tDefault catalog/schema: info_db/undefined\n\tAutocommit mode: undefined/unknown\n\tIsolation level: REPEATABLE_READ [default REPEATABLE_READ]\n\tJDBC fetch size: none\n\tPool: DataSourceConnectionProvider\n\tMinimum pool size: undefined/unknown\n\tMaximum pool size: undefined/unknown",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:16.247Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000182: No default (no-argument) constructor for class [com.stream.stream.error.entity.ErrorLogEntity] (class must be instantiated by Interceptor)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:16.387Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:16.430Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean",
+  "message" : "Initialized JPA EntityManagerFactory for persistence unit 'default'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:16.501Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.jpa.repository.query.QueryEnhancerFactories",
+  "message" : "Hibernate is in classpath; If applicable, HQL parser will be used.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:16.980Z",
+  "level" : "WARN",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration",
+  "message" : "spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:17.388Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.coyote.http11.Http11NioProtocol",
+  "message" : "Starting ProtocolHandler [\"http-nio-8081\"]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:17.402Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.tomcat.TomcatWebServer",
+  "message" : "Tomcat started on port 8081 (http) with context path '/'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:17.409Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplication",
+  "message" : "Started StreamApplication in 3.563 seconds (process running for 3.766)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:22.590Z",
+  "level" : "INFO",
+  "thread" : "http-nio-8081-exec-2",
+  "logger" : "org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]",
+  "message" : "Initializing Spring DispatcherServlet 'dispatcherServlet'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:22.590Z",
+  "level" : "INFO",
+  "thread" : "http-nio-8081-exec-2",
+  "logger" : "org.springframework.web.servlet.DispatcherServlet",
+  "message" : "Initializing Servlet 'dispatcherServlet'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:04:22.591Z",
+  "level" : "INFO",
+  "thread" : "http-nio-8081-exec-2",
+  "logger" : "org.springframework.web.servlet.DispatcherServlet",
+  "message" : "Completed initialization in 0 ms",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:49.829Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "org.springframework.boot.tomcat.GracefulShutdown",
+  "message" : "Commencing graceful shutdown. Waiting for active requests to complete",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:49.831Z",
+  "level" : "INFO",
+  "thread" : "tomcat-shutdown",
+  "logger" : "org.springframework.boot.tomcat.GracefulShutdown",
+  "message" : "Graceful shutdown complete",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:49.835Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean",
+  "message" : "Closing JPA EntityManagerFactory for persistence unit 'default'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:49.838Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Shutdown initiated...",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:49.840Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Shutdown completed.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:52.117Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplication",
+  "message" : "Starting StreamApplication using Java 21.0.13.1 with PID 15454 (/home/den/Desktop/Den/stream/target/classes started by den in /home/den/Desktop/Den/stream)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:52.129Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplication",
+  "message" : "No active profile set, falling back to 1 default profile: \"default\"",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:52.210Z",
+  "level" : "INFO",
+  "thread" : "background-preinit",
+  "logger" : "org.hibernate.validator.internal.util.Version",
+  "message" : "HV000001: Hibernate Validator 9.0.3.Final",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:52.495Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.repository.config.RepositoryConfigurationDelegate",
+  "message" : "Bootstrapping Spring Data JPA repositories in DEFAULT mode.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:52.523Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.repository.config.RepositoryConfigurationDelegate",
+  "message" : "Finished Spring Data repository scanning in 22 ms. Found 3 JPA repository interfaces.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:52.907Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.tomcat.TomcatWebServer",
+  "message" : "Tomcat initialized with port 8081 (http)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:52.914Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.coyote.http11.Http11NioProtocol",
+  "message" : "Initializing ProtocolHandler [\"http-nio-8081\"]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:52.915Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.catalina.core.StandardService",
+  "message" : "Starting service [Tomcat]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:52.915Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.catalina.core.StandardEngine",
+  "message" : "Starting Servlet engine: [Apache Tomcat/11.0.30]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:52.957Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.web.context.servlet.WebApplicationContextInitializer",
+  "message" : "Root WebApplicationContext: initialization completed in 802 ms",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:53.257Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.jpa",
+  "message" : "HHH008540: Processing PersistenceUnitInfo [name: default]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:53.280Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000001: Hibernate ORM core version 7.2.26.Final",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:53.513Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo",
+  "message" : "No LoadTimeWeaver setup: ignoring JPA class transformer",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:53.534Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Starting...",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:53.719Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.pool.HikariPool",
+  "message" : "HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@24888d8b",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:53.720Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Start completed.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:53.777Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.connections.pooling",
+  "message" : "HHH10001005: Database info:\n\tDatabase JDBC URL [jdbc:mysql://localhost:3306/info_db]\n\tDatabase driver: MySQL Connector/J\n\tDatabase dialect: MySQLDialect\n\tDatabase version: 8.0.46\n\tDefault catalog/schema: info_db/undefined\n\tAutocommit mode: undefined/unknown\n\tIsolation level: REPEATABLE_READ [default REPEATABLE_READ]\n\tJDBC fetch size: none\n\tPool: DataSourceConnectionProvider\n\tMinimum pool size: undefined/unknown\n\tMaximum pool size: undefined/unknown",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:54.147Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000182: No default (no-argument) constructor for class [com.stream.stream.error.entity.ErrorLogEntity] (class must be instantiated by Interceptor)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:54.270Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:54.309Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean",
+  "message" : "Initialized JPA EntityManagerFactory for persistence unit 'default'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:54.379Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.jpa.repository.query.QueryEnhancerFactories",
+  "message" : "Hibernate is in classpath; If applicable, HQL parser will be used.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:54.867Z",
+  "level" : "WARN",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration",
+  "message" : "spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:55.294Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.coyote.http11.Http11NioProtocol",
+  "message" : "Starting ProtocolHandler [\"http-nio-8081\"]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:55.305Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.tomcat.TomcatWebServer",
+  "message" : "Tomcat started on port 8081 (http) with context path '/'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:36:55.309Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplication",
+  "message" : "Started StreamApplication in 3.562 seconds (process running for 3.757)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:37:21.162Z",
+  "level" : "INFO",
+  "thread" : "http-nio-8081-exec-1",
+  "logger" : "org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]",
+  "message" : "Initializing Spring DispatcherServlet 'dispatcherServlet'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:37:21.162Z",
+  "level" : "INFO",
+  "thread" : "http-nio-8081-exec-1",
+  "logger" : "org.springframework.web.servlet.DispatcherServlet",
+  "message" : "Initializing Servlet 'dispatcherServlet'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:37:21.163Z",
+  "level" : "INFO",
+  "thread" : "http-nio-8081-exec-1",
+  "logger" : "org.springframework.web.servlet.DispatcherServlet",
+  "message" : "Completed initialization in 0 ms",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:37:39.913Z",
+  "level" : "ERROR",
+  "thread" : "http-nio-8081-exec-3",
+  "logger" : "com.stream.stream.error.web.GlobalExceptionHandler",
+  "message" : "Unhandled error on /info/create",
+  "context" : "default",
+  "exception" : "org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported\n\tat org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.handleNoMatch(RequestMappingInfoHandlerMapping.java:249)\n\tat org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.lookupHandlerMethod(AbstractHandlerMethodMapping.java:421)\n\tat org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.getHandlerInternal(AbstractHandlerMethodMapping.java:365)\n\tat org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:105)\n\tat org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:57)\n\tat org.springframework.web.servlet.handler.AbstractHandlerMapping.getHandler(AbstractHandlerMapping.java:533)\n\tat org.springframework.web.servlet.DispatcherServlet.getHandler(DispatcherServlet.java:1146)\n\tat org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:940)\n\tat org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:855)\n\tat org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:989)\n\tat org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:881)\n\tat jakarta.servlet.http.HttpServlet.service(HttpServlet.java:637)\n\tat org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:863)\n\tat jakarta.servlet.http.HttpServlet.service(HttpServlet.java:725)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132)\n\tat org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat com.stream.stream.security.ratelimit.RateLimitFilter.doFilterInternal(RateLimitFilter.java:75)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:97)\n\tat org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:378)\n\tat org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)\n\tat org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)\n\tat org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:101)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.authentication.AuthenticationFilter.doFilterInternal(AuthenticationFilter.java:194)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter.doFilterInternal(BearerTokenAuthenticationFilter.java:210)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.oauth2.server.resource.web.OAuth2ProtectedResourceMetadataFilter.doFilterInternal(OAuth2ProtectedResourceMetadataFilter.java:97)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)\n\tat org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:80)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:91)\n\tat org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:76)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)\n\tat org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)\n\tat org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)\n\tat org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:102)\n\tat org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:41)\n\tat org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:102)\n\tat org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:63)\n\tat org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)\n\tat org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:344)\n\tat org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:261)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:89)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:82)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:188)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164)\n\tat org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)\n\tat org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540)\n\tat org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:118)\n\tat org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86)\n\tat org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71)\n\tat org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:348)\n\tat org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:426)\n\tat org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71)\n\tat org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1330)\n\tat org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2203)\n\tat org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74)\n\tat org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:995)\n\tat org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481)\n\tat org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)\n\tat java.base/java.lang.Thread.run(Thread.java:1583)\n"
+}
+{
+  "timestamp" : "2026-12-28T01:38:25.612Z",
+  "level" : "ERROR",
+  "thread" : "http-nio-8081-exec-6",
+  "logger" : "com.stream.stream.error.web.GlobalExceptionHandler",
+  "message" : "Unhandled error on /info/create",
+  "context" : "default",
+  "exception" : "org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported\n\tat org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.handleNoMatch(RequestMappingInfoHandlerMapping.java:249)\n\tat org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.lookupHandlerMethod(AbstractHandlerMethodMapping.java:421)\n\tat org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.getHandlerInternal(AbstractHandlerMethodMapping.java:365)\n\tat org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:105)\n\tat org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:57)\n\tat org.springframework.web.servlet.handler.AbstractHandlerMapping.getHandler(AbstractHandlerMapping.java:533)\n\tat org.springframework.web.servlet.DispatcherServlet.getHandler(DispatcherServlet.java:1146)\n\tat org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:940)\n\tat org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:855)\n\tat org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:989)\n\tat org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:881)\n\tat jakarta.servlet.http.HttpServlet.service(HttpServlet.java:637)\n\tat org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:863)\n\tat jakarta.servlet.http.HttpServlet.service(HttpServlet.java:725)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132)\n\tat org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat com.stream.stream.security.ratelimit.RateLimitFilter.doFilterInternal(RateLimitFilter.java:75)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:97)\n\tat org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:378)\n\tat org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)\n\tat org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)\n\tat org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:101)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.authentication.AuthenticationFilter.doFilterInternal(AuthenticationFilter.java:194)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter.doFilterInternal(BearerTokenAuthenticationFilter.java:210)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.oauth2.server.resource.web.OAuth2ProtectedResourceMetadataFilter.doFilterInternal(OAuth2ProtectedResourceMetadataFilter.java:97)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)\n\tat org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:80)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:91)\n\tat org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:76)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)\n\tat org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)\n\tat org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)\n\tat org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:102)\n\tat org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:41)\n\tat org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:102)\n\tat org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:63)\n\tat org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)\n\tat org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:344)\n\tat org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:261)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:89)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:82)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:188)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164)\n\tat org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)\n\tat org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540)\n\tat org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:118)\n\tat org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86)\n\tat org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71)\n\tat org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:348)\n\tat org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:426)\n\tat org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71)\n\tat org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1330)\n\tat org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2203)\n\tat org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74)\n\tat org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:995)\n\tat org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481)\n\tat org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)\n\tat java.base/java.lang.Thread.run(Thread.java:1583)\n"
+}
+{
+  "timestamp" : "2026-12-28T01:38:26.587Z",
+  "level" : "ERROR",
+  "thread" : "http-nio-8081-exec-8",
+  "logger" : "com.stream.stream.error.web.GlobalExceptionHandler",
+  "message" : "Unhandled error on /info/create",
+  "context" : "default",
+  "exception" : "org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported\n\tat org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.handleNoMatch(RequestMappingInfoHandlerMapping.java:249)\n\tat org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.lookupHandlerMethod(AbstractHandlerMethodMapping.java:421)\n\tat org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.getHandlerInternal(AbstractHandlerMethodMapping.java:365)\n\tat org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:105)\n\tat org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:57)\n\tat org.springframework.web.servlet.handler.AbstractHandlerMapping.getHandler(AbstractHandlerMapping.java:533)\n\tat org.springframework.web.servlet.DispatcherServlet.getHandler(DispatcherServlet.java:1146)\n\tat org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:940)\n\tat org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:855)\n\tat org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:989)\n\tat org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:881)\n\tat jakarta.servlet.http.HttpServlet.service(HttpServlet.java:637)\n\tat org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:863)\n\tat jakarta.servlet.http.HttpServlet.service(HttpServlet.java:725)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132)\n\tat org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat com.stream.stream.security.ratelimit.RateLimitFilter.doFilterInternal(RateLimitFilter.java:75)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:97)\n\tat org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:378)\n\tat org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)\n\tat org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)\n\tat org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:101)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.authentication.AuthenticationFilter.doFilterInternal(AuthenticationFilter.java:194)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.oauth2.server.resource.web.authentication.BearerTokenAuthenticationFilter.doFilterInternal(BearerTokenAuthenticationFilter.java:210)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.oauth2.server.resource.web.OAuth2ProtectedResourceMetadataFilter.doFilterInternal(OAuth2ProtectedResourceMetadataFilter.java:97)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)\n\tat org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:80)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:91)\n\tat org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:76)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)\n\tat org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:387)\n\tat org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)\n\tat org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)\n\tat org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:102)\n\tat org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:41)\n\tat org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:102)\n\tat org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:63)\n\tat org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)\n\tat org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:344)\n\tat org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:261)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:89)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:82)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:188)\n\tat org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:105)\n\tat org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111)\n\tat org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164)\n\tat org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)\n\tat org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540)\n\tat org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:118)\n\tat org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86)\n\tat org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71)\n\tat org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:348)\n\tat org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:426)\n\tat org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71)\n\tat org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1330)\n\tat org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2203)\n\tat org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74)\n\tat org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:995)\n\tat org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481)\n\tat org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74)\n\tat java.base/java.lang.Thread.run(Thread.java:1583)\n"
+}
+{
+  "timestamp" : "2026-12-28T01:42:10.190Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "org.springframework.boot.tomcat.GracefulShutdown",
+  "message" : "Commencing graceful shutdown. Waiting for active requests to complete",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:10.192Z",
+  "level" : "INFO",
+  "thread" : "tomcat-shutdown",
+  "logger" : "org.springframework.boot.tomcat.GracefulShutdown",
+  "message" : "Graceful shutdown complete",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:10.195Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean",
+  "message" : "Closing JPA EntityManagerFactory for persistence unit 'default'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:10.196Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Shutdown initiated...",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:10.199Z",
+  "level" : "INFO",
+  "thread" : "SpringApplicationShutdownHook",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Shutdown completed.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:12.094Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplication",
+  "message" : "Starting StreamApplication using Java 21.0.13.1 with PID 15856 (/home/den/Desktop/Den/stream/target/classes started by den in /home/den/Desktop/Den/stream)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:12.105Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplication",
+  "message" : "No active profile set, falling back to 1 default profile: \"default\"",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:12.181Z",
+  "level" : "INFO",
+  "thread" : "background-preinit",
+  "logger" : "org.hibernate.validator.internal.util.Version",
+  "message" : "HV000001: Hibernate Validator 9.0.3.Final",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:12.484Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.repository.config.RepositoryConfigurationDelegate",
+  "message" : "Bootstrapping Spring Data JPA repositories in DEFAULT mode.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:12.513Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.repository.config.RepositoryConfigurationDelegate",
+  "message" : "Finished Spring Data repository scanning in 24 ms. Found 3 JPA repository interfaces.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:12.907Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.tomcat.TomcatWebServer",
+  "message" : "Tomcat initialized with port 8081 (http)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:12.913Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.coyote.http11.Http11NioProtocol",
+  "message" : "Initializing ProtocolHandler [\"http-nio-8081\"]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:12.915Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.catalina.core.StandardService",
+  "message" : "Starting service [Tomcat]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:12.915Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.catalina.core.StandardEngine",
+  "message" : "Starting Servlet engine: [Apache Tomcat/11.0.30]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:12.941Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.web.context.servlet.WebApplicationContextInitializer",
+  "message" : "Root WebApplicationContext: initialization completed in 809 ms",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:13.224Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.jpa",
+  "message" : "HHH008540: Processing PersistenceUnitInfo [name: default]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:13.250Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000001: Hibernate ORM core version 7.2.26.Final",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:13.474Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo",
+  "message" : "No LoadTimeWeaver setup: ignoring JPA class transformer",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:13.493Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Starting...",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:13.682Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.pool.HikariPool",
+  "message" : "HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5bfdc92b",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:13.683Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.zaxxer.hikari.HikariDataSource",
+  "message" : "HikariPool-1 - Start completed.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:13.740Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.connections.pooling",
+  "message" : "HHH10001005: Database info:\n\tDatabase JDBC URL [jdbc:mysql://localhost:3306/info_db]\n\tDatabase driver: MySQL Connector/J\n\tDatabase dialect: MySQLDialect\n\tDatabase version: 8.0.46\n\tDefault catalog/schema: info_db/undefined\n\tAutocommit mode: undefined/unknown\n\tIsolation level: REPEATABLE_READ [default REPEATABLE_READ]\n\tJDBC fetch size: none\n\tPool: DataSourceConnectionProvider\n\tMinimum pool size: undefined/unknown\n\tMaximum pool size: undefined/unknown",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:14.090Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000182: No default (no-argument) constructor for class [com.stream.stream.error.entity.ErrorLogEntity] (class must be instantiated by Interceptor)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:14.203Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.hibernate.orm.core",
+  "message" : "HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:14.246Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean",
+  "message" : "Initialized JPA EntityManagerFactory for persistence unit 'default'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:14.330Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.data.jpa.repository.query.QueryEnhancerFactories",
+  "message" : "Hibernate is in classpath; If applicable, HQL parser will be used.",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:14.827Z",
+  "level" : "WARN",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration",
+  "message" : "spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:15.274Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.apache.coyote.http11.Http11NioProtocol",
+  "message" : "Starting ProtocolHandler [\"http-nio-8081\"]",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:15.281Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "org.springframework.boot.tomcat.TomcatWebServer",
+  "message" : "Tomcat started on port 8081 (http) with context path '/'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:15.285Z",
+  "level" : "INFO",
+  "thread" : "main",
+  "logger" : "com.stream.stream.StreamApplication",
+  "message" : "Started StreamApplication in 3.565 seconds (process running for 3.762)",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:15.596Z",
+  "level" : "INFO",
+  "thread" : "http-nio-8081-exec-2",
+  "logger" : "org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]",
+  "message" : "Initializing Spring DispatcherServlet 'dispatcherServlet'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:15.596Z",
+  "level" : "INFO",
+  "thread" : "http-nio-8081-exec-2",
+  "logger" : "org.springframework.web.servlet.DispatcherServlet",
+  "message" : "Initializing Servlet 'dispatcherServlet'",
+  "context" : "default"
+}
+{
+  "timestamp" : "2026-12-28T01:42:15.597Z",
+  "level" : "INFO",
+  "thread" : "http-nio-8081-exec-2",
+  "logger" : "org.springframework.web.servlet.DispatcherServlet",
+  "message" : "Completed initialization in 1 ms",
+  "context" : "default"
+}

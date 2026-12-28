@@ -32,18 +32,18 @@ public class InfoService {
     private final InfoMyBatis infoMyBatis;
     private final ServiceAccessGuard accessGuard;
 
-    @SecOps(SecOps.Operation.WRITE)
+//    @SecOps(SecOps.Operation.WRITE)
 //    @CacheEvict(key = "'getInfos'")
     public ApiResponse<InfoRes.InfoMainRes> createInfo(InfoDto.InfoReq infoReq, HttpServletRequest request) {
         accessGuard.require(request, null, ServicePermissionWRDU.InfoService, Permission.W);
 
         try {
-            InfoEntity create = InfoEntity.builder()
+            InfoEntity save = InfoEntity.builder()
                     .name(infoReq.getName())
                     .department(infoReq.getDepartment())
                     .build();
+            infoMyBatis.insertInfo(save); // id filled by useGeneratedKeys
 
-            InfoEntity save = infoRepository.save(create);
             InfoRes.InfoMainRes data = new InfoRes.InfoMainRes();
             data.setId(save.getId());
             data.setName(save.getName());
@@ -114,7 +114,7 @@ public class InfoService {
 
         try {
             long total = infoMyBatis.countInfos();
-            List<InfoEntity> infoEntities = infoMyBatis.findPage(safeSize,offset);
+            List<InfoEntity> infoEntities = infoMyBatis.findInfosByPage(safeSize,offset);
             List<InfoRes.InfoMainRes> infoResList = infoEntities.stream()
                     .map(infoEntity -> {
                         InfoRes.InfoMainRes infoRes = new InfoRes.InfoMainRes();
