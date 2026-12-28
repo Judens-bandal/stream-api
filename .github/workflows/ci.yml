@@ -15,7 +15,7 @@ permissions:
   contents: read
 
 jobs:
-  test:
+  ci:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     services:
@@ -59,7 +59,7 @@ jobs:
           retention-days: 7
 
   docker-build:
-    needs: test
+    needs: ci
     if: github.event_name == 'push' && github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
     timeout-minutes: 25
