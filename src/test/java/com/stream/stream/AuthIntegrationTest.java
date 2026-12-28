@@ -19,13 +19,16 @@ import org.springframework.test.context.TestPropertySource;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 import org.springframework.transaction.annotation.Transactional;
+import org.springframework.transaction.annotation.Propagation;
 import org.springframework.web.context.WebApplicationContext;
 import tools.jackson.databind.json.JsonMapper;
 
 import java.util.UUID;
 import java.util.Map;
 import java.util.Set;
+import java.time.Duration;
 
+import static org.awaitility.Awaitility.await;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
@@ -260,6 +263,7 @@ class AuthIntegrationTest {
     }
 
     @Test
+    @Transactional(propagation = Propagation.NOT_SUPPORTED)
     void missingAndInvalidBearerTokensAreSavedAsUnauthorizedErrors() throws Exception {
         String path = "/unauthorized-test/" + UUID.randomUUID();
         var anonymousResponse = mvc.perform(get(path).header(HttpHeaders.USER_AGENT, "test-client"))
@@ -274,7 +278,12 @@ class AuthIntegrationTest {
                 .andExpect(status().isUnauthorized())
                 .andExpect(jsonPath("$.status").value(401));
 
-        assertThat(jdbc.queryForObject("SELECT COUNT(*) FROM error_log WHERE uri = ? AND status = 401 AND user_id IS NULL AND name IS NULL",
-                Integer.class, path)).isEqualTo(2);
+        try {
+            await().atMost(Duration.ofSeconds(10)).untilAsserted(() ->
+                    assertThat(jdbc.queryForObject("SELECT COUNT(*) FROM error_log WHERE uri = ? AND status = 401 AND user_id IS NULL AND name IS NULL",
+                            Integer.class, path)).isEqualTo(2));
+        } finally {
+            jdbc.update("DELETE FROM error_log WHERE uri = ?", path);
+        }
     }
 }
