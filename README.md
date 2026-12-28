@@ -18,11 +18,12 @@ It uses Java 17, an isolated MySQL 8.4 database, disposable test credentials, an
 a generated test-only JWT key. `./mvnw -B -ntp clean verify` runs the tests and
 packages the application; test reports are uploaded even when tests fail.
 
-After tests pass on a push to `master`, CI publishes
-`<DOCKERHUB_USERNAME>/stream-api:<commit-sha>`. Set the repository Actions
-variable `DOCKERHUB_USERNAME` and secret `DOCKERHUB_TOKEN` (a Docker Hub token
-with write access). Pull requests never log in or publish images. Docker Hub
-publishing does not require GitHub Packages permissions.
+After tests pass on a push to `master`, CI builds the Docker image. To also
+publish it as `<DOCKERHUB_USERNAME>/stream-api:<commit-sha>`, set the repository
+Actions variable `DOCKERHUB_USERNAME` and secret `DOCKERHUB_TOKEN` (a Docker Hub
+token with write access). If neither is configured, CI builds without publishing;
+if only one is configured, the job fails. Pull requests never log in or publish
+images. Docker Hub publishing does not require GitHub Packages permissions.
 
 Build locally with `docker build -t stream-api .`. The image runs as a non-root
 user on port 8081 and contains no `.env`, Git history, or local logs. Supply
