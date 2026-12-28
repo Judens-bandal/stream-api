@@ -22,5 +22,14 @@ public interface UserControlMyBatis {
     List<ReqResUSerControl.UserRes> getAllUsers();
 
 
+    //lorem ipsum
+//    @Select("SELECT id, error_code, message, timestamp FROM error_logs")
+//    @Results({
+//            @Result(column = "id", property = "id"),
+//            @Result(column = "error_code", property = "error_code"),
+//            @Result(column = "message", property = "message"),
+//            @Result(column = "timestamp", property = "timestamp")
+//    })
+//    List<ReqResUSerControl.ErrorLogRes> getAllErrorLogs();
 
 }
