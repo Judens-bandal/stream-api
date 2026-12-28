@@ -1,8 +1,7 @@
-package com.stream.stream.security.authorization;
+package com.stream.stream.common.control;
 
 import java.util.Locale;
 
-import com.stream.stream.user_control.service.UserControlService;
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 

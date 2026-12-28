@@ -1,6 +1,6 @@
 package com.stream.stream.auth.repository;
 
-import com.stream.stream.auth.entity.UserEntity;
+import com.stream.stream.entity.UserEntity;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 import java.util.Optional;

@@ -10,7 +10,7 @@ import lombok.Data;
 import java.util.Map;
 
 @Data
-@Builder
+@Builder(toBuilder = true)
 @AllArgsConstructor
 @JsonPropertyOrder({"method", "uri", "status","custom_code", "error", "message", "user_id", "name", "timestamp", "field_errors", "ip", "user_agent", "device", "os"})
 public class ErrorResponse {

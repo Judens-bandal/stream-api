@@ -1,4 +1,4 @@
-package com.stream.stream.security.authorization;
+package com.stream.stream.common.control;
 
 import java.util.Collections;
 import java.util.EnumMap;

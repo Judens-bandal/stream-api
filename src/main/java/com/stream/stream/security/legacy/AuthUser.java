@@ -1,6 +1,6 @@
 package com.stream.stream.security.legacy;
 
-import com.stream.stream.auth.entity.UserEntity;
+import com.stream.stream.entity.UserEntity;
 import lombok.Builder;
 import lombok.Data;
 import org.jspecify.annotations.Nullable;

@@ -17,4 +17,14 @@ public class InfoDto {
         @NotBlank(message = "Department cannot be blank")
         private String department;
     }
+
+    @Data
+    public static class InfoReqWithId{
+//        private int id;
+        @NotBlank(message = "Name cannot be blank")
+        private String name;
+        @NotBlank(message = "Department cannot be blank")
+        private String department;
+    }
+
 }

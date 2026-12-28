@@ -1,4 +1,4 @@
-package com.stream.stream.security.web;
+package com.stream.stream.security.handler;
 
 import com.stream.stream.error.service.ErrorLogService;
 import com.stream.stream.error.web.ErrorResponse;
@@ -21,7 +21,7 @@ import java.time.Instant;
 
 @Component
 @RequiredArgsConstructor
-public class UnauthorizedEntryPoint implements AuthenticationEntryPoint {
+public class RestAuthenticationEntryPoint implements AuthenticationEntryPoint {
     private final ErrorLogService errorLogService;
     private final JsonMapper jsonMapper;
 
@@ -43,7 +43,7 @@ public class UnauthorizedEntryPoint implements AuthenticationEntryPoint {
                 .device(device.device())
                 .os(device.os())
                 .build();
-        errorLogService.record(body);
+        errorLogService.recordAsync(body.toBuilder().build(), body.getMessage(), null);
         response.setStatus(HttpStatus.UNAUTHORIZED.value());
         response.setHeader(HttpHeaders.WWW_AUTHENTICATE, "Bearer");
         response.setContentType(MediaType.APPLICATION_JSON_VALUE);

@@ -1,8 +1,6 @@
-package com.stream.stream.auth.entity;
+package com.stream.stream.entity;
 
-
-import com.stream.stream.security.authorization.Permission;
-import com.stream.stream.security.authorization.ServicePermissionWRDU;
+import com.stream.stream.common.control.SuperPermissionExtractor;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
@@ -14,8 +12,8 @@ import org.hibernate.annotations.UpdateTimestamp;
 import org.hibernate.type.SqlTypes;
 
 import java.time.Instant;
+import java.util.LinkedHashMap;
 import java.util.Map;
-import java.util.Set;
 
 @Data
 @Builder
@@ -47,9 +45,22 @@ public class UserEntity {
     @Column(name = "role", nullable = false, length = 32)
     private String role;
 
-    @Column(name = "super_permission")
+    @Builder.Default
+    @Column(name = "is_active", nullable = false, columnDefinition = "boolean default true")
+    private boolean active = true;
+
+    @Column(name = "super_permission", columnDefinition = "json")
     @JdbcTypeCode(SqlTypes.JSON)
-    private Map<String, Map<ServicePermissionWRDU, Set<Permission>>> superPermission;
+    private Map<String, Object> superPermission;
+
+    @PrePersist
+    @PreUpdate
+    void canonicalizePermissions() {
+        if (superPermission != null) {
+            superPermission = new LinkedHashMap<>(SuperPermissionExtractor.toBitmasks(
+                    new SuperPermissionExtractor().extract(Map.of("super_permission", superPermission))));
+        }
+    }
 
     @CreationTimestamp
     @Column(name = "created_at", nullable = false, updatable = false)

@@ -1,6 +1,6 @@
 package com.stream.stream.security.legacy;
 
-import com.stream.stream.auth.entity.UserEntity;
+import com.stream.stream.entity.UserEntity;
 import com.stream.stream.auth.repository.UserRepo;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.userdetails.UserDetails;

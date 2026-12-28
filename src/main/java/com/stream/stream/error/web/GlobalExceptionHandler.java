@@ -2,7 +2,7 @@ package com.stream.stream.error.web;
 
 import com.stream.stream.error.exception.ExceptionCode;
 
-import com.stream.stream.security.authorization.ServiceAccessDeniedException;
+import com.stream.stream.common.control.ServiceAccessDeniedException;
 import com.stream.stream.error.service.ErrorLogService;
 import com.stream.stream.error.exception.Excep;
 import com.stream.stream.error.exception.ResourceNotFoundException;

@@ -5,6 +5,7 @@ import com.stream.stream.error.web.ErrorResponse;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.dao.DataAccessException;
+import org.springframework.scheduling.annotation.Async;
 import org.springframework.security.core.Authentication;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.security.oauth2.server.resource.authentication.JwtAuthenticationToken;
@@ -24,7 +25,15 @@ public class ErrorLogService {
     }
 
     public void record(ErrorResponse body, String logMessage) {
-        Long userId = authenticatedUserId();
+        persist(body, logMessage, authenticatedUserId());
+    }
+
+    @Async("securityAuditExecutor")
+    public void recordAsync(ErrorResponse snapshot, String logMessage, Long userId) {
+        persist(snapshot, logMessage, userId);
+    }
+
+    private void persist(ErrorResponse body, String logMessage, Long userId) {
         body.setUser_id(userId);
         body.setName(null);
         if (userId != null) {
@@ -45,12 +54,15 @@ public class ErrorLogService {
         }
     }
 
-    private Long authenticatedUserId() {
+    public static Long authenticatedUserId() {
         Authentication authentication = SecurityContextHolder.getContext().getAuthentication();
         if (!(authentication instanceof JwtAuthenticationToken jwt) || !jwt.isAuthenticated()) {
             return null;
         }
         Object id = jwt.getToken().getClaim("id");
+        if (id == null) {
+            id = jwt.getToken().getSubject();
+        }
         if (id == null) {
             return null;
         }

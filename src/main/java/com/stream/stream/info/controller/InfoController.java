@@ -10,9 +10,9 @@ import com.stream.stream.error.exception.ExceptionCode;
 import com.stream.stream.error.web.ValidationErrorCode;
 import jakarta.validation.Valid;
 import jakarta.servlet.http.HttpServletRequest;
+import jakarta.websocket.server.PathParam;
 import lombok.AllArgsConstructor;
 import lombok.Data;
-import org.apache.ibatis.annotations.Param;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -27,22 +27,26 @@ public class InfoController {
     private final InfoService infoService;
 
     @PostMapping("/create")
-    @ValidationErrorCode(ExceptionCode.CREATE_INFO_ERR)
-    public ResponseEntity<ApiResponse<InfoRes.InfoMainRes>> createInfo(@Valid @RequestBody InfoDto.InfoReq infoReq,
-                                                                      HttpServletRequest request) {
-        ApiResponse<InfoRes.InfoMainRes> response = infoService.createInfo(infoReq, request);
+    public ResponseEntity<ApiResponse<InfoRes.InfoMainRes>> createInfo(@Valid @RequestBody InfoDto.InfoReq infoReq) {
+        ApiResponse<InfoRes.InfoMainRes> response = infoService.createInfo(infoReq);
         return ResponseEntity.ok(response);
     }
 
     @GetMapping()
-    public ResponseEntity getInfos(HttpServletRequest request) {
-        List<InfoRes.InfoMainRes> infos = infoService.getInfos(request);
+    public ResponseEntity getInfos() {
+        List<InfoRes.InfoMainRes> infos = infoService.getInfos();
 
         return new ResponseEntity<>(new MultiResponse<>(infos), HttpStatus.OK);
     }
 
+    @PutMapping("/update{id}")
+    public ResponseEntity updateInfo(@RequestParam("id") int id, @Valid @RequestBody InfoDto.InfoReq req ) {
+        ApiResponse<InfoRes.InfoMainRes> response = infoService.updateInfo(req, id);
+        return new ResponseEntity<>(new SingleResponse<>(response.getData()), HttpStatus.OK);
+    }
+
     @GetMapping("/t{id}")
-    public  ResponseEntity getInfo(@Param("id") int id) {
+    public  ResponseEntity getInfo(@PathVariable("id") int id ) {
         InfoRes.InfoName info = infoService.getInfo(id);
 
         return new ResponseEntity<>(new SingleResponse<>(info), HttpStatus.OK);
@@ -56,7 +60,7 @@ public class InfoController {
     }
 
     @GetMapping("/bots")
-    public ApiResponse<List<InfoRes.InfoMainRes>> getBots() {
+    public ApiResponse<List<InfoRes.InfoMainRes>> getBots( ) {
         return infoService.getAllBot();
     }
 }

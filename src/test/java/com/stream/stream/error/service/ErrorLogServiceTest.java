@@ -5,6 +5,11 @@ import com.stream.stream.error.web.ErrorResponse;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.dao.DataAccessResourceFailureException;
+import org.springframework.context.annotation.AnnotationConfigApplicationContext;
+import com.stream.stream.security.config.SecurityAuditConfig;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.TimeUnit;
+import java.util.concurrent.atomic.AtomicReference;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.core.context.SecurityContextHolder;
 import org.springframework.security.oauth2.jwt.Jwt;
@@ -69,6 +74,31 @@ class ErrorLogServiceTest {
         assertThat(body.getName()).isNull();
         assertThat(body.getUser_id()).isEqualTo(42L);
         verify(mapper).insertErrorLog(body, null, null, "Error", 42L);
+    }
+
+    @Test
+    void asyncAuditUsesCapturedIdentityOnWorkerThread() throws Exception {
+        CountDownLatch recorded = new CountDownLatch(1);
+        AtomicReference<String> threadName = new AtomicReference<>();
+        ErrorResponse body = ErrorResponse.builder().message("Denied").build();
+        when(mapper.findUserName(42L)).thenReturn("Verified User");
+        when(mapper.insertErrorLog(body, null, null, "Denied", 42L)).thenAnswer(invocation -> {
+            threadName.set(Thread.currentThread().getName());
+            recorded.countDown();
+            return 1;
+        });
+        try (AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext()) {
+            context.register(SecurityAuditConfig.class);
+            context.registerBean(ErrorLogMyBatis.class, () -> mapper);
+            context.registerBean(JsonMapper.class, () -> JsonMapper.builder().build());
+            context.registerBean(ErrorLogService.class);
+            context.refresh();
+            context.getBean(ErrorLogService.class).recordAsync(body, "Denied", 42L);
+            assertThat(recorded.await(5, TimeUnit.SECONDS)).isTrue();
+            assertThat(threadName.get()).startsWith("security-audit-");
+            assertThat(body.getUser_id()).isEqualTo(42L);
+            assertThat(body.getName()).isEqualTo("Verified User");
+        }
     }
 
     private void setJwt(String id) {

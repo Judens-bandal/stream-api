@@ -2,8 +2,9 @@ package com.stream.stream.auth.service;
 
 import com.stream.stream.auth.dto.AuthRequest;
 import com.stream.stream.auth.dto.RegisterRequest;
+import com.stream.stream.common.control.SuperPermissionExtractor;
 import com.stream.stream.security.authentication.TokenConfig;
-import com.stream.stream.auth.entity.UserEntity;
+import com.stream.stream.entity.UserEntity;
 import com.stream.stream.auth.repository.UserRepo;
 import org.springframework.security.authentication.BadCredentialsException;
 import org.springframework.security.crypto.password.PasswordEncoder;
@@ -22,18 +23,21 @@ import java.time.Instant;
 import java.time.temporal.ChronoUnit;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 
 @Service
 public class AuthService {
     private final UserRepo users;
     private final PasswordEncoder passwords;
     private final JwtEncoder tokens;
+    private final SuperPermissionExtractor permissions;
     private final String dummyHash;
 
-    public AuthService(UserRepo users, PasswordEncoder passwords, JwtEncoder tokens) {
+    public AuthService(UserRepo users, PasswordEncoder passwords, JwtEncoder tokens, SuperPermissionExtractor permissions) {
         this.users = users;
         this.passwords = passwords;
         this.tokens = tokens;
+        this.permissions = permissions;
         this.dummyHash = passwords.encode("unmatched-account-password");
     }
 
@@ -56,16 +60,17 @@ public class AuthService {
         validatePasswordBytes(request.password());
         UserEntity user = users.findByEmail(normalize(request.email())).orElse(null);
         boolean matched = passwords.matches(request.password(), user == null ? dummyHash : user.getPasswordHash());
-        if (user == null || !matched) {
+        if (user == null || !matched || !user.isActive()) {
             throw new BadCredentialsException("Invalid email or password");
         }
         Instant now = Instant.now();
         JwtClaimsSet.Builder builder = JwtClaimsSet.builder().issuer(TokenConfig.ISSUER).audience(List.of(TokenConfig.ISSUER))
-                .subject(user.getEmail()).issuedAt(now).expiresAt(now.plus(1, ChronoUnit.HOURS))
+                .subject(user.getId().toString()).issuedAt(now).expiresAt(now.plus(1, ChronoUnit.HOURS))
                 .claim("id", user.getId().toString()).claim("role", user.getRole())
                 .claim("roles", List.of(user.getRole()));
         if (user.getSuperPermission() != null) {
-            builder.claim("super_permission", user.getSuperPermission());
+            builder.claim("perms", SuperPermissionExtractor.toBitmasks(
+                    permissions.extract(Map.of("super_permission", user.getSuperPermission()))));
         }
         JwtClaimsSet claims = builder.build();
         return tokens.encode(JwtEncoderParameters.from(JwsHeader.with(MacAlgorithm.HS256).build(), claims)).getTokenValue();

@@ -1,12 +1,12 @@
 package com.stream.stream.error.repository;
 
-import com.stream.stream.auth.entity.UserEntity;
+import com.stream.stream.entity.UserEntity;
 import com.stream.stream.auth.repository.UserRepo;
 import com.stream.stream.error.exception.ExceptionCode;
 import com.stream.stream.error.service.ErrorLogService;
 import com.stream.stream.error.web.ErrorResponse;
-import com.stream.stream.security.authorization.Permission;
-import com.stream.stream.security.authorization.ServicePermissionWRDU;
+import com.stream.stream.common.control.Permission;
+import com.stream.stream.common.control.ServicePermissionWRDU;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -69,7 +69,7 @@ class ErrorLogMapperIntegrationTest {
         users.saveAndFlush(UserEntity.builder().name("Error Reader").email(email)
                 .passwordHash(passwords.encode(password)).role("USER")
                 .superPermission(Map.of("service", Map.of(
-                        ServicePermissionWRDU.UserControlService, Set.of(Permission.R)))).build());
+                        ServicePermissionWRDU.ErrorLogService, Set.of(Permission.R)))).build());
         String login = "{\"email\":\"" + email + "\",\"password\":\"" + password + "\"}";
         String token = json.readTree(mvc.perform(post("/auth/login").contentType(MediaType.APPLICATION_JSON)
                         .content(login)).andExpect(status().isOk()).andReturn().getResponse().getContentAsString())

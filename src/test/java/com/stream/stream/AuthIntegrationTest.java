@@ -1,9 +1,9 @@
 package com.stream.stream;
 
 import com.stream.stream.auth.repository.UserRepo;
-import com.stream.stream.security.authorization.Permission;
-import com.stream.stream.security.authorization.ServicePermissionWRDU;
-import com.stream.stream.auth.entity.UserEntity;
+import com.stream.stream.common.control.Permission;
+import com.stream.stream.common.control.ServicePermissionWRDU;
+import com.stream.stream.entity.UserEntity;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -78,7 +78,7 @@ class AuthIntegrationTest {
         assertThat(result.getHeader(HttpHeaders.CACHE_CONTROL)).contains("no-store");
         String token = json.readTree(result.getContentAsString()).get("access_token").asString();
         var decoded = decoder.decode(token);
-        assertThat(decoded.getSubject()).isEqualTo(email);
+        assertThat(decoded.getSubject()).isEqualTo(stored.getId().toString());
         assertThat(decoded.getClaimAsStringList("roles")).containsExactly("USER");
         mvc.perform(get("/info").header(HttpHeaders.AUTHORIZATION, "Bearer " + token))
                 .andExpect(status().isForbidden());
@@ -245,9 +245,9 @@ class AuthIntegrationTest {
             assertThat(user.has("passwordHash")).isFalse();
             assertThat(user.has("password_hash")).isFalse();
             if (email.equals(user.get("email").asString())) {
-                var permissions = json.readTree(user.get("super_permission").asString()).get("service");
-                assertThat(permissions.get("InfoService").get(0).asString()).isEqualTo("W");
-                assertThat(permissions.get("UserControlService").get(0).asString()).isEqualTo("R");
+                var permissions = json.readTree(user.get("super_permission").asString());
+                assertThat(permissions.get("InfoService").asInt()).isEqualTo(2);
+                assertThat(permissions.get("UserControlService").asInt()).isEqualTo(1);
                 foundReader = true;
             } else if (otherEmail.equals(user.get("email").asString())) {
                 assertThat(user.get("super_permission").isNull()).isTrue();

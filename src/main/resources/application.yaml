@@ -22,7 +22,7 @@ app:
     paths:
       - /info/create
       - /info
-      - /auth/login
+#      - /auth/login
       - /auth/register
     capacity: 2
     refill-tokens: 2

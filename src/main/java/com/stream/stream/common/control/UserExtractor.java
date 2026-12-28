@@ -1,7 +1,8 @@
-package com.stream.stream.security.authorization;
+package com.stream.stream.common.control;
 
 import jakarta.servlet.http.HttpServletRequest;
 import java.util.LinkedHashMap;
+import java.util.Locale;
 import java.util.Map;
 import java.util.Objects;
 import java.util.Set;
@@ -15,7 +16,7 @@ import org.springframework.stereotype.Component;
 public class UserExtractor {
 
     private static final Set<String> ELEVATED_ROLES = Set.of(
-            "ADMIN", "USER", "IT"
+            "ADMIN", "DOCTOR"
     );
 
     private final SuperPermissionExtractor permissionExtractor;
@@ -29,16 +30,23 @@ public class UserExtractor {
 
         String role = asString(claims.get("role"));
         String requestUserId = firstNonBlank(asString(claims.get("id")), asString(claims.get("sub")));
-        String fallbackId = firstNonBlank(asString(dtoId), requestUserId);
-
-        String resolvedId = isElevated(role) ? fallbackId : requestUserId;
+        String resolvedId = resolveId(role, dtoId, requestUserId);
         Map<ServicePermissionWRDU, Set<Permission>> permissions = permissionExtractor.extract(claims);
 
         return new ExtractedUser(role, resolvedId, permissions);
     }
 
-    private boolean isElevated(String role) {
-        return role != null && ELEVATED_ROLES.contains(role.trim().toUpperCase());
+    static String resolveId(String role, String dtoId, String authenticatedId) {
+        String requested = dtoId == null || dtoId.isBlank() ? authenticatedId : dtoId.trim();
+        return isElevated(role) ? requested : authenticatedId;
+    }
+
+    private static boolean isElevated(String role) {
+        if (role == null) {
+            return false;
+        }
+        String normalized = role.trim().toUpperCase(Locale.ROOT);
+        return ELEVATED_ROLES.contains(normalized.startsWith("ROLE_") ? normalized.substring(5) : normalized);
     }
 
     private Map<String, Object> resolveClaims(HttpServletRequest request) {
@@ -47,15 +55,14 @@ public class UserExtractor {
         Authentication auth = SecurityContextHolder.getContext().getAuthentication();
         if (auth != null && auth.isAuthenticated()) {
             if (auth instanceof JwtAuthenticationToken jwtAuth) {
-                claims.putAll(jwtAuth.getToken().getClaims());
+                return jwtAuth.getToken().getClaims();
             } else if (auth.getPrincipal() instanceof Jwt jwt) {
-                claims.putAll(jwt.getClaims());
-            } else if (auth.getDetails() instanceof Map<?, ?> details) {
-                putAllStringKeys(claims, details);
+                return jwt.getClaims();
             }
         }
 
-        if (request != null) {
+        // Only trusted server-side code may mark request claims as verified.
+        if (request != null && Boolean.TRUE.equals(request.getAttribute("jwtClaimsVerified"))) {
             for (String attr : new String[]{"claims", "user"}) {
                 Object value = request.getAttribute(attr);
                 if (value instanceof Map<?, ?> map) {
