@@ -33,7 +33,7 @@ public class UserControlService {
     }
 
 
-//    @ServicePermissions(ServicePermissionWRDU.ErrorLogService)
+    @ServicePermissions(ServicePermissionWRDU.ErrorLogService)
     @RequirePermission(Permission.R)
     public List<ReqResUSerControl.ErrorRes> getAllErrors(HttpServletRequest request) {
         try {
