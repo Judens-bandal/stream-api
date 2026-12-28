@@ -10,12 +10,15 @@ for security configuration and database setup.
 
 ## CI and Docker
 
-The `ci` workflow runs on pull requests to `main`/`develop` and pushes to `main`.
+The `ci` workflow runs on pull requests targeting `master`/`feature01`, pushes
+to those branches, and manual dispatches. Pull-request branch filters refer to
+the target branch, not the source branch. Merge the workflow into the default
+branch to make its manual "Run workflow" button available.
 It uses Java 17, an isolated MySQL 8.4 database, disposable test credentials, and
 a generated test-only JWT key. `./mvnw -B -ntp clean verify` runs the tests and
 packages the application; test reports are uploaded even when tests fail.
 
-After tests pass on a push to `main`, CI publishes
+After tests pass on a push to `master`, CI publishes
 `<DOCKERHUB_USERNAME>/stream-api:<commit-sha>`. Set the repository Actions
 variable `DOCKERHUB_USERNAME` and secret `DOCKERHUB_TOKEN` (a Docker Hub token
 with write access). Pull requests never log in or publish images. Docker Hub
